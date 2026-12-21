@@ -66,7 +66,7 @@ export default function App() {
       const j = await res.json();
       const results: any[] = Array.isArray(j.results) ? j.results : [];
       const recent: any[] = Array.isArray(j.recentPosts) ? j.recentPosts : [];
-      let liveFound = 0;
+      const liveFound = results.filter((x) => x && x.exists === true).length;
       update((d) => {
         const accounts = d.accounts.map((a) => {
           const r = results.find((x) => x && (x.id === a.id || String(x.platform).toLowerCase() === a.id));
@@ -77,7 +77,6 @@ export default function App() {
             return next;
           }
           if (r.exists === true) {
-            liveFound++;
             if (a.status === "pending") next.status = "live";
             if (typeof r.followers === "number") next.followers = r.followers;
             if (typeof r.postsCount === "number") next.posts = r.postsCount;
