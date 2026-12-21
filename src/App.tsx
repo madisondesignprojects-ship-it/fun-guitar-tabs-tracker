@@ -14,8 +14,8 @@ const TABS: { id: Tab; label: string; icon: string }[] = [
 ];
 
 const PLATFORM_COLOR: Record<string, string> = {
-  youtube: "#ff4e45", patreon: "#ff8a5b", tiktok: "#25f4ee", instagram: "#e15aa8", bluesky: "#4aa3ff",
-  x: "#e8e1d8", reddit: "#ff6a33", threads: "#d8cfc4", facebook: "#5b8cff", manual: "#d9a441",
+  youtube: "#ff0000", patreon: "#f96854", tiktok: "#0f172a", instagram: "#d62976", bluesky: "#1185fe",
+  x: "#0f172a", reddit: "#ff4500", threads: "#0f172a", facebook: "#1877f2", manual: "#64748b",
 };
 const platformName = (id: string) =>
   ({ youtube: "YouTube", patreon: "Patreon", tiktok: "TikTok", instagram: "Instagram", bluesky: "Bluesky", x: "X",
@@ -117,7 +117,7 @@ export default function App() {
     <div className="app">
       <header className="topbar">
         <div className="brand">
-          <span className="logo" aria-hidden="true">🎸</span>
+          <span className="logo" aria-hidden="true"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><path d="M9 18V5l12-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="18" cy="16" r="3"/></svg></span>
           <div className="brand-text">
             <h1>fun guitar tabs!</h1>
             <span className="handle">@funguitartabs</span>
@@ -174,7 +174,6 @@ function KpiStrip({ data, today, update, onToast, goTab }: { data: AppData; toda
   const thisWeek = mondayOf(today);
   const longDone = data.longFormWeeks.includes(thisWeek);
   const todayDone = data.postedDays.includes(today);
-  const breakouts = allPosts(data).filter((p) => (p.views || 0) >= 100000).length;
   const vids = Math.min(videosLive(data), 5);
 
   return (
@@ -206,11 +205,6 @@ function KpiStrip({ data, today, update, onToast, goTab }: { data: AppData; toda
         <span className="kpi-label">Patreon</span>
         <span className="kpi-value">{fmtNum(data.patreon.members)} <small>members</small></span>
         <span className="kpi-sub">{fmtMoney(data.patreon.revenue)}/mo · Launch {vids} / 5 videos</span>
-      </button>
-      <button className="kpi" onClick={() => goTab("posts")}>
-        <span className="kpi-label">Breakouts (&gt;100k)</span>
-        <span className="kpi-value">{breakouts}</span>
-        <span className="kpi-sub">videos with 100k+ views</span>
       </button>
     </section>
   );
@@ -556,9 +550,8 @@ function PostsTab({ data, today, update, onToast }: { data: AppData; today: stri
           <ul className="posts">
             {posts.map((p) => {
               const url = safeUrl(p.url);
-              const brk = (p.views || 0) >= 100000;
               return (
-                <li key={p.id} className={"post" + (brk ? " breakout" : "")}>
+                <li key={p.id} className="post">
                   <div className="post-main">
                     <div className="post-title">{url ? <a href={url} target="_blank" rel="noopener noreferrer">{p.title} ↗</a> : p.title}</div>
                     <div className="post-meta">
@@ -567,7 +560,6 @@ function PostsTab({ data, today, update, onToast }: { data: AppData; today: stri
                       <span>{p.source === "auto" ? "Auto" : "Manual"}</span>
                       {p.songType && <span className="tag">{p.songType}</span>}
                       {p.length ? <span className="tag">{p.length}s</span> : null}
-                      {brk && <span className="brk">🔥 &gt;100k Breakout</span>}
                     </div>
                   </div>
                   <div className="post-stats">

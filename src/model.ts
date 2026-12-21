@@ -108,7 +108,7 @@ export function defaultAccounts(): Account[] {
   });
   return [
     { ...mk("youtube", "YouTube", "core", `https://www.youtube.com/@${H}`, true), status: "live", channelId: "UCM2fH5v7rDUpHLt-FE_I2Eg" },
-    mk("patreon", "Patreon", "core", `https://www.patreon.com/${H}`, true),
+    { ...mk("patreon", "Patreon", "core", "https://www.patreon.com/c/funguitartabs", true), status: "live" },
     mk("tiktok", "TikTok", "core", `https://www.tiktok.com/@${H}`, false),
     mk("instagram", "Instagram", "core", `https://www.instagram.com/${H}`, false),
     mk("bluesky", "Bluesky", "secondary", `https://bsky.app/profile/${H}.bsky.social`, true),
