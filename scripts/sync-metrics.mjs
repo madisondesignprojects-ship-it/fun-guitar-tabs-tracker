@@ -324,6 +324,46 @@ async function facebook(status) {
   return a;
 }
 
+// ---------------- Safeguard: never wipe browser-checked Insights numbers ----------------
+// Server-side public fetches can't see per-post Insights on Instagram, Threads, Reddit, etc.
+// When a run returns null for a metric (or can't read comments), keep the last known
+// non-null value / top comments from the existing snapshot.
+const METRIC_KEYS = ["views", "likes", "comments", "shares", "saves"];
+function preserveKnown(apps, prev) {
+  if (!prev || !Array.isArray(prev.apps)) return apps;
+  for (const a of apps) {
+    const p = prev.apps.find((x) => x.id === a.id);
+    if (!p) continue;
+    // An account that is confirmed not to exist has nothing to preserve.
+    if (a.status !== "live" && p.status !== "live") continue;
+    let kept = false;
+    a.metrics = a.metrics || {};
+    for (const k of METRIC_KEYS) {
+      if ((a.metrics[k] === null || a.metrics[k] === undefined) && p.metrics && typeof p.metrics[k] === "number") {
+        a.metrics[k] = p.metrics[k];
+        kept = true;
+      }
+    }
+    const commentsUnreadable = a.metrics.comments === null || a.metrics.comments === undefined || a.needsBrowserCheck || !a.autoTracked;
+    if ((!a.topComments || a.topComments.length === 0) && Array.isArray(p.topComments) && p.topComments.length > 0 && (commentsUnreadable || typeof a.metrics.comments !== "number")) {
+      a.topComments = p.topComments;
+      kept = true;
+    }
+    if ((a.followers === null || a.followers === undefined) && typeof p.followers === "number") a.followers = p.followers;
+    if ((a.posts === null || a.posts === undefined) && typeof p.posts === "number") a.posts = p.posts;
+    if ((!a.recentPosts || a.recentPosts.length === 0) && Array.isArray(p.recentPosts) && p.recentPosts.length > 0 && p.browserCheckedAt) a.recentPosts = p.recentPosts;
+    if (p.browserCheckedAt) {
+      a.browserCheckedAt = p.browserCheckedAt;
+      // Public preview follower counts can lag; don't replace a newer browser-checked count
+      // unless the server count is higher.
+      if (typeof p.followers === "number" && (typeof a.followers !== "number" || a.followers < p.followers)) a.followers = p.followers;
+      if (kept && p.trackingNote) a.trackingNote = p.trackingNote;
+      if (kept) a.needsBrowserCheck = false;
+    }
+  }
+  return apps;
+}
+
 async function main() {
   let statuses = {};
   try {
@@ -349,6 +389,8 @@ async function main() {
     threads(st("threads", "pending")),
     facebook(st("facebook", "pending")),
   ]);
+
+  preserveKnown(apps, prev);
 
   const totals = { views: 0, likes: 0, comments: 0, shares: 0, saves: 0, followers: 0 };
   for (const a of apps) {
