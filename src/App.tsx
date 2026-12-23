@@ -155,7 +155,7 @@ export default function App() {
         </div>
         <div className="metric-cards">
           {METRIC_KEYS.map((k) => (
-            <div key={k} className={"mcard " + k}>
+            <div key={k} className={"mcard m-" + k}>
               <span className="kpi-label">{k === "saves" ? "Saves / Bookmarks" : "Total " + METRIC_LABEL[k]}</span>
               <span className="kpi-value">{fmt(totals.t[k])}</span>
               <span className="kpi-sub">{totals.known[k]} of {apps.length || 9} apps reporting</span>
