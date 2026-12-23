@@ -117,7 +117,7 @@ export default function Planner() {
     <div className="app">
       <header className="topbar">
         <div className="brand">
-          <span className="logo" aria-hidden="true"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><path d="M9 18V5l12-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="18" cy="16" r="3"/></svg></span>
+          <span className="logo" aria-hidden="true"><img src="/favicon.svg" width="42" height="42" alt="" /></span>
           <div className="brand-text">
             <h1>fun guitar tabs!</h1>
             <span className="handle">@funguitartabs</span>
