@@ -1,0 +1,267 @@
+{
+  "version": 2,
+  "lastCheckedAt": "2026-12-23T07:30:31.616Z",
+  "liveCount": 6,
+  "totals": {
+    "views": 1395,
+    "likes": 34,
+    "comments": 2,
+    "shares": 0,
+    "saves": 0,
+    "followers": 43
+  },
+  "apps": [
+    {
+      "id": "youtube",
+      "platform": "YouTube",
+      "handle": "@funguitartabs",
+      "url": "https://www.youtube.com/@funguitartabs",
+      "status": "live",
+      "followers": 2,
+      "posts": 1,
+      "metrics": {
+        "views": 1395,
+        "likes": 34,
+        "comments": 2,
+        "shares": null,
+        "saves": null
+      },
+      "topComments": [
+        {
+          "author": "@MiguResearchInstitute",
+          "text": "Nice",
+          "likes": 1,
+          "date": "2026-12-22T00:00:00.000Z",
+          "postTitle": "YKWIM? by Yot Club, the main riff, every note on the fretboard 🎸 #shorts",
+          "url": "https://www.youtube.com/watch?v=8kTw5ReQgi4"
+        },
+        {
+          "author": "@squibman",
+          "text": "Thanks! Doing our best.",
+          "likes": 1,
+          "date": "2026-12-22T00:00:00.000Z",
+          "postTitle": "YKWIM? by Yot Club, the main riff, every note on the fretboard 🎸 #shorts",
+          "url": "https://www.youtube.com/watch?v=8kTw5ReQgi4"
+        }
+      ],
+      "recentPosts": [
+        {
+          "id": "8kTw5ReQgi4",
+          "title": "YKWIM? by Yot Club, the main riff, every note on the fretboard 🎸 #shorts",
+          "url": "https://www.youtube.com/watch?v=8kTw5ReQgi4",
+          "date": "2026-12-21",
+          "views": 1395,
+          "likes": 34,
+          "comments": 2
+        }
+      ],
+      "autoTracked": true,
+      "needsBrowserCheck": false,
+      "trackingNote": "Auto-synced from the public YouTube channel (video list, views, likes, comments). Shares and saves aren't public on YouTube.",
+      "checkedAt": "2026-12-23T07:30:27.872Z",
+      "channelId": "UCM2fH5v7rDUpHLt-FE_I2Eg"
+    },
+    {
+      "id": "patreon",
+      "platform": "Patreon",
+      "handle": "@funguitartabs",
+      "url": "https://www.patreon.com/c/funguitartabs",
+      "status": "live",
+      "followers": 1,
+      "posts": 3,
+      "metrics": {
+        "views": null,
+        "likes": 0,
+        "comments": 0,
+        "shares": null,
+        "saves": null
+      },
+      "topComments": [],
+      "recentPosts": [
+        {
+          "id": "178967722",
+          "title": "Welcome to fun guitar tabs!",
+          "url": "https://www.patreon.com/funguitartabs/posts/welcome-to-fun-178967722",
+          "date": "2026-12-21T18:49:31.000+00:00",
+          "likes": 0,
+          "comments": 0
+        },
+        {
+          "id": "178967797",
+          "title": "YKWIM? by Yot Club — Main Riff & Bass Walk (3D Note-Drop + Printable Tab)",
+          "url": "https://www.patreon.com/funguitartabs/posts/ykwim-by-yot-3d-178967797",
+          "date": "2026-12-21T18:50:33.000+00:00",
+          "likes": 0,
+          "comments": 0
+        },
+        {
+          "id": "179096769",
+          "title": "Freakin Out by Dexter and the Moonrocks — 3D Guitar Tab (First 8 Bars)",
+          "url": "https://www.patreon.com/funguitartabs/posts/freakin-out-by-8-179096769",
+          "date": "2026-12-23T00:20:30.000+00:00",
+          "likes": 0,
+          "comments": 0
+        }
+      ],
+      "autoTracked": true,
+      "needsBrowserCheck": false,
+      "trackingNote": "Auto-synced from Patreon's public page data (members, posts, likes, comments). Views, shares and saves aren't public.",
+      "checkedAt": "2026-12-23T07:30:27.910Z",
+      "paidMembers": 0
+    },
+    {
+      "id": "tiktok",
+      "platform": "TikTok",
+      "handle": "@funguitartabs",
+      "url": "https://www.tiktok.com/@funguitartabs",
+      "status": "blocked",
+      "followers": null,
+      "posts": null,
+      "metrics": {
+        "views": null,
+        "likes": null,
+        "comments": null,
+        "shares": null,
+        "saves": null
+      },
+      "topComments": [],
+      "recentPosts": [],
+      "autoTracked": false,
+      "needsBrowserCheck": false,
+      "trackingNote": "TikTok says this account doesn't exist yet.",
+      "checkedAt": "2026-12-23T07:30:27.911Z"
+    },
+    {
+      "id": "instagram",
+      "platform": "Instagram",
+      "handle": "@funguitartabs",
+      "url": "https://www.instagram.com/funguitartabs/",
+      "status": "live",
+      "followers": 40,
+      "posts": 2,
+      "metrics": {
+        "views": null,
+        "likes": null,
+        "comments": null,
+        "shares": null,
+        "saves": null
+      },
+      "topComments": [],
+      "recentPosts": [],
+      "autoTracked": true,
+      "needsBrowserCheck": true,
+      "trackingNote": "Followers and post count auto-synced from the public profile preview. Views, likes, comments, shares and saves need a browser check or manual entry.",
+      "checkedAt": "2026-12-23T07:30:27.912Z"
+    },
+    {
+      "id": "bluesky",
+      "platform": "Bluesky",
+      "handle": "@funguitartabs",
+      "url": "https://bsky.app/profile/funguitartabs.bsky.social",
+      "status": "live",
+      "followers": 0,
+      "posts": 0,
+      "metrics": {
+        "views": null,
+        "likes": 0,
+        "comments": 0,
+        "shares": 0,
+        "saves": null
+      },
+      "topComments": [],
+      "recentPosts": [],
+      "autoTracked": true,
+      "needsBrowserCheck": false,
+      "trackingNote": "Auto-synced from the public Bluesky API. Bluesky doesn't show views or saves publicly.",
+      "checkedAt": "2026-12-23T07:30:27.914Z"
+    },
+    {
+      "id": "x",
+      "platform": "X",
+      "handle": "@funguitartabs",
+      "url": "https://x.com/funguitartabs",
+      "status": "blocked",
+      "followers": null,
+      "posts": null,
+      "metrics": {
+        "views": null,
+        "likes": null,
+        "comments": null,
+        "shares": null,
+        "saves": null
+      },
+      "topComments": [],
+      "recentPosts": [],
+      "autoTracked": false,
+      "needsBrowserCheck": false,
+      "trackingNote": "X reports no account with this handle.",
+      "checkedAt": "2026-12-23T07:29:56Z"
+    },
+    {
+      "id": "reddit",
+      "platform": "Reddit",
+      "handle": "@funguitartabs",
+      "url": "https://www.reddit.com/user/funguitartabs/",
+      "status": "live",
+      "followers": null,
+      "posts": null,
+      "metrics": {
+        "views": null,
+        "likes": null,
+        "comments": null,
+        "shares": null,
+        "saves": null
+      },
+      "topComments": [],
+      "recentPosts": [],
+      "autoTracked": false,
+      "needsBrowserCheck": true,
+      "trackingNote": "Reddit blocks automated server requests (HTTP 403). Needs a browser check or manual entry.",
+      "checkedAt": "2026-12-23T07:30:27.915Z"
+    },
+    {
+      "id": "threads",
+      "platform": "Threads",
+      "handle": "@funguitartabs",
+      "url": "https://www.threads.com/@funguitartabs",
+      "status": "live",
+      "followers": 0,
+      "posts": 2,
+      "metrics": {
+        "views": null,
+        "likes": null,
+        "comments": null,
+        "shares": null,
+        "saves": null
+      },
+      "topComments": [],
+      "recentPosts": [],
+      "autoTracked": true,
+      "needsBrowserCheck": true,
+      "trackingNote": "Followers and thread count auto-synced from the public profile preview. Views, likes, replies, reposts and saves need a browser check or manual entry.",
+      "checkedAt": "2026-12-23T07:30:27.916Z"
+    },
+    {
+      "id": "facebook",
+      "platform": "Facebook",
+      "handle": "@funguitartabs",
+      "url": "https://www.facebook.com/funguitartabs",
+      "status": "needs_user",
+      "followers": null,
+      "posts": null,
+      "metrics": {
+        "views": null,
+        "likes": null,
+        "comments": null,
+        "shares": null,
+        "saves": null
+      },
+      "topComments": [],
+      "recentPosts": [],
+      "autoTracked": false,
+      "needsBrowserCheck": false,
+      "trackingNote": "No Facebook Page yet (setup needs Jacob's personal Facebook).",
+      "checkedAt": "2026-12-23T07:30:27.917Z"
+    }
+  ]
+}
