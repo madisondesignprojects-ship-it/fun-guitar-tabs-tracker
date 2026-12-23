@@ -1,14 +1,14 @@
 {
   "version": 2,
-  "lastCheckedAt": "2026-12-23T07:48:20.561Z",
+  "lastCheckedAt": "2026-12-23T16:06:45.095Z",
   "liveCount": 6,
   "totals": {
-    "views": 85013,
-    "likes": 4948,
-    "comments": 18,
-    "shares": 992,
-    "saves": 4458,
-    "followers": 82
+    "views": 90529,
+    "likes": 5229,
+    "comments": 20,
+    "shares": 1084,
+    "saves": 4682,
+    "followers": 85
   },
   "apps": [
     {
@@ -20,9 +20,9 @@
       "followers": 2,
       "posts": 2,
       "metrics": {
-        "views": 1581,
-        "likes": 37,
-        "comments": 2,
+        "views": 2591,
+        "likes": 42,
+        "comments": 3,
         "shares": null,
         "saves": null
       },
@@ -31,7 +31,7 @@
           "author": "@MiguResearchInstitute",
           "text": "Nice",
           "likes": 1,
-          "date": "2026-12-22T00:00:00.000Z",
+          "date": "2026-12-23T00:00:00.000Z",
           "postTitle": "YKWIM? by Yot Club, the main riff, every note on the fretboard 🎸 #shorts",
           "url": "https://www.youtube.com/watch?v=8kTw5ReQgi4"
         },
@@ -39,9 +39,17 @@
           "author": "@squibman",
           "text": "Thanks! Doing our best.",
           "likes": 1,
-          "date": "2026-12-22T00:00:00.000Z",
+          "date": "2026-12-23T00:00:00.000Z",
           "postTitle": "YKWIM? by Yot Club, the main riff, every note on the fretboard 🎸 #shorts",
           "url": "https://www.youtube.com/watch?v=8kTw5ReQgi4"
+        },
+        {
+          "author": "@greenfreeman_switided",
+          "text": "Wheres the AI tag?",
+          "likes": 0,
+          "date": "2026-12-23T09:00:00.000Z",
+          "postTitle": "Freakin Out - Dexter and the Moonrocks (3D Guitar Tab) #shorts #guitartabs",
+          "url": "https://www.youtube.com/watch?v=L4cx9xTxW4M"
         }
       ],
       "recentPosts": [
@@ -50,24 +58,24 @@
           "title": "Freakin Out - Dexter and the Moonrocks (3D Guitar Tab) #shorts #guitartabs",
           "url": "https://www.youtube.com/watch?v=L4cx9xTxW4M",
           "date": "2026-12-23",
-          "views": 186,
-          "likes": 3,
-          "comments": 0
+          "views": 1186,
+          "likes": 7,
+          "comments": 1
         },
         {
           "id": "8kTw5ReQgi4",
           "title": "YKWIM? by Yot Club, the main riff, every note on the fretboard 🎸 #shorts",
           "url": "https://www.youtube.com/watch?v=8kTw5ReQgi4",
           "date": "2026-12-21",
-          "views": 1395,
-          "likes": 34,
+          "views": 1405,
+          "likes": 35,
           "comments": 2
         }
       ],
       "autoTracked": true,
       "needsBrowserCheck": false,
       "trackingNote": "Auto-synced from the public YouTube channel (video list, views, likes, comments). Shares and saves aren't public on YouTube.",
-      "checkedAt": "2026-12-23T07:48:14.038Z",
+      "checkedAt": "2026-12-23T16:06:37.566Z",
       "channelId": "UCM2fH5v7rDUpHLt-FE_I2Eg"
     },
     {
@@ -115,7 +123,7 @@
       "autoTracked": true,
       "needsBrowserCheck": false,
       "trackingNote": "Auto-synced from Patreon's public page data (members, posts, likes, comments). Views, shares and saves aren't public.",
-      "checkedAt": "2026-12-23T07:48:14.094Z",
+      "checkedAt": "2026-12-23T16:06:37.642Z",
       "paidMembers": 0
     },
     {
@@ -138,7 +146,7 @@
       "autoTracked": false,
       "needsBrowserCheck": false,
       "trackingNote": "TikTok says this account doesn't exist yet.",
-      "checkedAt": "2026-12-23T07:48:14.095Z"
+      "checkedAt": "2026-12-23T16:06:37.643Z"
     },
     {
       "id": "instagram",
@@ -146,20 +154,20 @@
       "handle": "@funguitartabs",
       "url": "https://www.instagram.com/funguitartabs/",
       "status": "live",
-      "followers": 79,
+      "followers": 82,
       "posts": 2,
       "metrics": {
-        "views": 83399,
-        "likes": 4907,
-        "comments": 15,
-        "shares": 992,
-        "saves": 4458
+        "views": 87894,
+        "likes": 5183,
+        "comments": 16,
+        "shares": 1084,
+        "saves": 4682
       },
       "topComments": [
         {
           "author": "@guitar_addicted94",
           "text": "Hypergamy",
-          "likes": 163,
+          "likes": 170,
           "date": null,
           "postTitle": "YKWIM? (Yot Club)",
           "url": "https://www.instagram.com/funguitartabs/reel/DhOKqQhTGFJ/"
@@ -167,7 +175,7 @@
         {
           "author": "@dobbywanked",
           "text": "Tf is wrong with the head 😭",
-          "likes": 28,
+          "likes": 29,
           "date": null,
           "postTitle": "YKWIM? (Yot Club)",
           "url": "https://www.instagram.com/funguitartabs/reel/DhOKqQhTGFJ/"
@@ -190,7 +198,7 @@
         },
         {
           "author": "@jayvanillaicetee",
-          "text": "bro our comment is so good, we're gonna blow up",
+          "text": "@guitar_addicted94 bro our comment is so good, we're gonna blow up",
           "likes": 4,
           "date": null,
           "postTitle": "YKWIM? (Yot Club)",
@@ -202,17 +210,17 @@
           "id": "DhOKqQhTGFJ",
           "title": "YKWIM? (Yot Club)",
           "url": "https://www.instagram.com/funguitartabs/reel/DhOKqQhTGFJ/",
-          "views": 81948,
-          "likes": 4850,
-          "comments": 15,
-          "shares": 986,
-          "saves": 4440
+          "views": 86414,
+          "likes": 5126,
+          "comments": 16,
+          "shares": 1078,
+          "saves": 4664
         },
         {
           "id": "DhRicYhTxzf",
           "title": "Freakin Out (Dexter and the Moonrocks)",
           "url": "https://www.instagram.com/funguitartabs/reel/DhRicYhTxzf/",
-          "views": 1451,
+          "views": 1480,
           "likes": 57,
           "comments": 0,
           "shares": 6,
@@ -221,9 +229,9 @@
       ],
       "autoTracked": false,
       "needsBrowserCheck": false,
-      "trackingNote": "Synced from signed-in Instagram Reel Insights (YKWIM?: 81,948 views; Freakin Out: 1,451 views).",
-      "checkedAt": "2026-12-23T07:48:14.096Z",
-      "browserCheckedAt": "2026-12-23T07:47:00.000Z"
+      "trackingNote": "Synced from signed-in Instagram Reel Insights (YKWIM?: 86,414 views; Freakin Out: 1,480 views).",
+      "checkedAt": "2026-12-23T16:06:37.645Z",
+      "browserCheckedAt": "2026-12-23T16:09:58.617Z"
     },
     {
       "id": "bluesky",
@@ -245,7 +253,7 @@
       "autoTracked": true,
       "needsBrowserCheck": false,
       "trackingNote": "Auto-synced from the public Bluesky API. Bluesky doesn't show views or saves publicly.",
-      "checkedAt": "2026-12-23T07:48:14.098Z"
+      "checkedAt": "2026-12-23T16:06:37.647Z"
     },
     {
       "id": "x",
@@ -278,7 +286,7 @@
       "followers": 0,
       "posts": 2,
       "metrics": {
-        "views": 32,
+        "views": 41,
         "likes": 2,
         "comments": 0,
         "shares": 0,
@@ -288,20 +296,20 @@
       "recentPosts": [
         {
           "title": "Freakin Out",
-          "views": 16,
+          "views": 23,
           "likes": 1
         },
         {
           "title": "YKWIM?",
-          "views": 16,
+          "views": 18,
           "likes": 1
         }
       ],
       "autoTracked": false,
       "needsBrowserCheck": false,
       "trackingNote": "Synced from signed-in Reddit Insights (2 profile posts; Reddit does not expose saves).",
-      "checkedAt": "2026-12-23T07:48:14.099Z",
-      "browserCheckedAt": "2026-12-23T07:47:00.000Z"
+      "checkedAt": "2026-12-23T16:06:37.648Z",
+      "browserCheckedAt": "2026-12-23T16:09:58.617Z"
     },
     {
       "id": "threads",
@@ -312,7 +320,7 @@
       "followers": 0,
       "posts": 2,
       "metrics": {
-        "views": 1,
+        "views": 3,
         "likes": 2,
         "comments": 1,
         "shares": 0,
@@ -332,8 +340,8 @@
       "autoTracked": true,
       "needsBrowserCheck": false,
       "trackingNote": "Synced from signed-in Threads Insights (2 posts).",
-      "checkedAt": "2026-12-23T07:48:14.100Z",
-      "browserCheckedAt": "2026-12-23T07:47:00.000Z"
+      "checkedAt": "2026-12-23T16:06:37.649Z",
+      "browserCheckedAt": "2026-12-23T16:09:58.617Z"
     },
     {
       "id": "facebook",
@@ -355,7 +363,7 @@
       "autoTracked": false,
       "needsBrowserCheck": false,
       "trackingNote": "No Facebook Page yet (setup needs Jacob's personal Facebook).",
-      "checkedAt": "2026-12-23T07:48:14.101Z"
+      "checkedAt": "2026-12-23T16:06:37.650Z"
     }
   ]
 }
