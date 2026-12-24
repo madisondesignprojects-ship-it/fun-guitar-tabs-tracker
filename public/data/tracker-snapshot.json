@@ -1,14 +1,14 @@
 {
   "version": 2,
-  "lastCheckedAt": "2026-12-23T16:06:45.095Z",
+  "lastCheckedAt": "2026-12-24T04:16:03.690Z",
   "liveCount": 6,
   "totals": {
-    "views": 90529,
-    "likes": 5229,
-    "comments": 20,
-    "shares": 1084,
-    "saves": 4682,
-    "followers": 85
+    "views": 105902,
+    "likes": 6154,
+    "comments": 26,
+    "shares": 1251,
+    "saves": 5293,
+    "followers": 93
   },
   "apps": [
     {
@@ -18,10 +18,10 @@
       "url": "https://www.youtube.com/@funguitartabs",
       "status": "live",
       "followers": 2,
-      "posts": 2,
+      "posts": 4,
       "metrics": {
-        "views": 2591,
-        "likes": 42,
+        "views": 3866,
+        "likes": 68,
         "comments": 3,
         "shares": null,
         "saves": null
@@ -31,7 +31,7 @@
           "author": "@MiguResearchInstitute",
           "text": "Nice",
           "likes": 1,
-          "date": "2026-12-23T00:00:00.000Z",
+          "date": "2026-12-22T00:00:00.000Z",
           "postTitle": "YKWIM? by Yot Club, the main riff, every note on the fretboard 🎸 #shorts",
           "url": "https://www.youtube.com/watch?v=8kTw5ReQgi4"
         },
@@ -39,7 +39,7 @@
           "author": "@squibman",
           "text": "Thanks! Doing our best.",
           "likes": 1,
-          "date": "2026-12-23T00:00:00.000Z",
+          "date": "2026-12-22T00:00:00.000Z",
           "postTitle": "YKWIM? by Yot Club, the main riff, every note on the fretboard 🎸 #shorts",
           "url": "https://www.youtube.com/watch?v=8kTw5ReQgi4"
         },
@@ -54,12 +54,30 @@
       ],
       "recentPosts": [
         {
+          "id": "QEcKab0xWLw",
+          "title": "Jingle Bell Rock — Bobby Helms (3D Guitar Tab) #guitar #christmas #guitartabs",
+          "url": "https://www.youtube.com/watch?v=QEcKab0xWLw",
+          "date": "2026-12-24",
+          "views": 260,
+          "likes": 5,
+          "comments": 0
+        },
+        {
+          "id": "zaD95GVWTPg",
+          "title": "Do I Wanna Know? — Arctic Monkeys (3D Guitar Tab) #guitar #arcticmonkeys #guitartabs",
+          "url": "https://www.youtube.com/watch?v=zaD95GVWTPg",
+          "date": "2026-12-23",
+          "views": 922,
+          "likes": 15,
+          "comments": 0
+        },
+        {
           "id": "L4cx9xTxW4M",
           "title": "Freakin Out - Dexter and the Moonrocks (3D Guitar Tab) #shorts #guitartabs",
           "url": "https://www.youtube.com/watch?v=L4cx9xTxW4M",
           "date": "2026-12-23",
-          "views": 1186,
-          "likes": 7,
+          "views": 1239,
+          "likes": 11,
           "comments": 1
         },
         {
@@ -67,15 +85,15 @@
           "title": "YKWIM? by Yot Club, the main riff, every note on the fretboard 🎸 #shorts",
           "url": "https://www.youtube.com/watch?v=8kTw5ReQgi4",
           "date": "2026-12-21",
-          "views": 1405,
-          "likes": 35,
+          "views": 1445,
+          "likes": 37,
           "comments": 2
         }
       ],
       "autoTracked": true,
       "needsBrowserCheck": false,
       "trackingNote": "Auto-synced from the public YouTube channel (video list, views, likes, comments). Shares and saves aren't public on YouTube.",
-      "checkedAt": "2026-12-23T16:06:37.566Z",
+      "checkedAt": "2026-12-24T04:11:12.581Z",
       "channelId": "UCM2fH5v7rDUpHLt-FE_I2Eg"
     },
     {
@@ -85,10 +103,10 @@
       "url": "https://www.patreon.com/c/funguitartabs",
       "status": "live",
       "followers": 1,
-      "posts": 3,
+      "posts": 6,
       "metrics": {
         "views": null,
-        "likes": 0,
+        "likes": 1,
         "comments": 0,
         "shares": null,
         "saves": null
@@ -118,12 +136,36 @@
           "date": "2026-12-23T00:20:30.000+00:00",
           "likes": 0,
           "comments": 0
+        },
+        {
+          "id": "179193153",
+          "title": "Do I Wanna Know? by Arctic Monkeys — Main Riff (3D Guitar Tabs)",
+          "url": "https://www.patreon.com/funguitartabs/posts/do-i-wanna-know-179193153",
+          "date": "2026-12-23T22:21:12.000+00:00",
+          "likes": 0,
+          "comments": 0
+        },
+        {
+          "id": "179205907",
+          "title": "Jingle Bell Rock by Bobby Helms — Intro Riff (3D Guitar Tabs)",
+          "url": "https://www.patreon.com/funguitartabs/posts/jingle-bell-rock-179205907",
+          "date": "2026-12-24T01:32:09.000+00:00",
+          "likes": 0,
+          "comments": 0
+        },
+        {
+          "id": "179215148",
+          "title": "2 Mystery Christmas Songs Dropping on Christmas Day! 🎄🎸",
+          "url": "https://www.patreon.com/funguitartabs/posts/2-mystery-songs-179215148",
+          "date": "2026-12-24T03:58:09.000+00:00",
+          "likes": 1,
+          "comments": 0
         }
       ],
       "autoTracked": true,
       "needsBrowserCheck": false,
       "trackingNote": "Auto-synced from Patreon's public page data (members, posts, likes, comments). Views, shares and saves aren't public.",
-      "checkedAt": "2026-12-23T16:06:37.642Z",
+      "checkedAt": "2026-12-24T04:11:12.628Z",
       "paidMembers": 0
     },
     {
@@ -146,7 +188,7 @@
       "autoTracked": false,
       "needsBrowserCheck": false,
       "trackingNote": "TikTok says this account doesn't exist yet.",
-      "checkedAt": "2026-12-23T16:06:37.643Z"
+      "checkedAt": "2026-12-24T04:11:12.630Z"
     },
     {
       "id": "instagram",
@@ -154,20 +196,20 @@
       "handle": "@funguitartabs",
       "url": "https://www.instagram.com/funguitartabs/",
       "status": "live",
-      "followers": 82,
-      "posts": 2,
+      "followers": 90,
+      "posts": 5,
       "metrics": {
-        "views": 87894,
-        "likes": 5183,
-        "comments": 16,
-        "shares": 1084,
-        "saves": 4682
+        "views": 101975,
+        "likes": 6078,
+        "comments": 19,
+        "shares": 1251,
+        "saves": 5293
       },
       "topComments": [
         {
           "author": "@guitar_addicted94",
           "text": "Hypergamy",
-          "likes": 170,
+          "likes": 189,
           "date": null,
           "postTitle": "YKWIM? (Yot Club)",
           "url": "https://www.instagram.com/funguitartabs/reel/DhOKqQhTGFJ/"
@@ -175,7 +217,7 @@
         {
           "author": "@dobbywanked",
           "text": "Tf is wrong with the head 😭",
-          "likes": 29,
+          "likes": 30,
           "date": null,
           "postTitle": "YKWIM? (Yot Club)",
           "url": "https://www.instagram.com/funguitartabs/reel/DhOKqQhTGFJ/"
@@ -183,7 +225,7 @@
         {
           "author": "@abraham_lizard",
           "text": "Si no es piano w",
-          "likes": 16,
+          "likes": 21,
           "date": null,
           "postTitle": "YKWIM? (Yot Club)",
           "url": "https://www.instagram.com/funguitartabs/reel/DhOKqQhTGFJ/"
@@ -199,7 +241,7 @@
         {
           "author": "@jayvanillaicetee",
           "text": "@guitar_addicted94 bro our comment is so good, we're gonna blow up",
-          "likes": 4,
+          "likes": 5,
           "date": null,
           "postTitle": "YKWIM? (Yot Club)",
           "url": "https://www.instagram.com/funguitartabs/reel/DhOKqQhTGFJ/"
@@ -207,31 +249,61 @@
       ],
       "recentPosts": [
         {
-          "id": "DhOKqQhTGFJ",
-          "title": "YKWIM? (Yot Club)",
-          "url": "https://www.instagram.com/funguitartabs/reel/DhOKqQhTGFJ/",
-          "views": 86414,
-          "likes": 5126,
-          "comments": 16,
-          "shares": 1078,
-          "saves": 4664
+          "id": "DhUTJECTeSy",
+          "title": "2 mystery Christmas songs are dropping on Christmas Day…",
+          "url": "https://www.instagram.com/funguitartabs/p/DhUTJECTeSy/",
+          "views": 0,
+          "likes": 0,
+          "comments": 0,
+          "shares": 0,
+          "saves": 0
+        },
+        {
+          "id": "DhUCiIizXRw",
+          "title": "Jingle Bell Rock – Bobby Helms",
+          "url": "https://www.instagram.com/funguitartabs/reel/DhUCiIizXRw/",
+          "views": 2293,
+          "likes": 80,
+          "comments": 1,
+          "shares": 6,
+          "saves": 30
+        },
+        {
+          "id": "DhTtjT1T34G",
+          "title": "Do I Wanna Know? – Arctic Monkeys",
+          "url": "https://www.instagram.com/funguitartabs/reel/DhTtjT1T34G/",
+          "views": 4506,
+          "likes": 354,
+          "comments": 2,
+          "shares": 34,
+          "saves": 206
         },
         {
           "id": "DhRicYhTxzf",
           "title": "Freakin Out (Dexter and the Moonrocks)",
           "url": "https://www.instagram.com/funguitartabs/reel/DhRicYhTxzf/",
-          "views": 1480,
+          "views": 1502,
           "likes": 57,
           "comments": 0,
           "shares": 6,
-          "saves": 18
+          "saves": 19
+        },
+        {
+          "id": "DhOKqQhTGFJ",
+          "title": "YKWIM? (Yot Club)",
+          "url": "https://www.instagram.com/funguitartabs/reel/DhOKqQhTGFJ/",
+          "views": 93674,
+          "likes": 5587,
+          "comments": 16,
+          "shares": 1205,
+          "saves": 5038
         }
       ],
-      "autoTracked": false,
+      "autoTracked": true,
       "needsBrowserCheck": false,
-      "trackingNote": "Synced from signed-in Instagram Reel Insights (YKWIM?: 86,414 views; Freakin Out: 1,480 views).",
-      "checkedAt": "2026-12-23T16:06:37.645Z",
-      "browserCheckedAt": "2026-12-23T16:09:58.617Z"
+      "trackingNote": "Synced from signed-in Instagram Insights (5 posts; YKWIM?: 93,674 views; Do I Wanna Know?: 4,506 views; Jingle Bell Rock: 2,293 views; Freakin Out: 1,502 views).",
+      "checkedAt": "2026-12-24T04:11:12.631Z",
+      "browserCheckedAt": "2026-12-24T04:16:03.690Z"
     },
     {
       "id": "bluesky",
@@ -253,7 +325,7 @@
       "autoTracked": true,
       "needsBrowserCheck": false,
       "trackingNote": "Auto-synced from the public Bluesky API. Bluesky doesn't show views or saves publicly.",
-      "checkedAt": "2026-12-23T16:06:37.647Z"
+      "checkedAt": "2026-12-24T04:11:12.632Z"
     },
     {
       "id": "x",
@@ -275,7 +347,7 @@
       "autoTracked": false,
       "needsBrowserCheck": false,
       "trackingNote": "X reports no account with this handle.",
-      "checkedAt": "2026-12-23T07:29:56Z"
+      "checkedAt": "2026-12-24T04:11:12.201Z"
     },
     {
       "id": "reddit",
@@ -284,32 +356,82 @@
       "url": "https://www.reddit.com/user/funguitartabs/",
       "status": "live",
       "followers": 0,
-      "posts": 2,
+      "posts": 5,
       "metrics": {
-        "views": 41,
-        "likes": 2,
-        "comments": 0,
+        "views": 54,
+        "likes": 5,
+        "comments": 3,
         "shares": 0,
         "saves": null
       },
-      "topComments": [],
+      "topComments": [
+        {
+          "author": "u/funguitartabs",
+          "text": "Quick holiday heads-up! We're dropping 2 mystery Christmas songs on Christmas Day so you can grab your guitar and play along with family. Drop your guesses below and let us know what songs you want to see tabbed next!",
+          "likes": 1,
+          "date": null,
+          "postTitle": "2 Mystery Christmas Songs Dropping on Christmas Day",
+          "url": "https://www.reddit.com/user/funguitartabs/comments/1yscfcr/2_mystery_christmas_songs_dropping_on_christmas/"
+        },
+        {
+          "author": "u/funguitartabs",
+          "text": "Full-song PDF & Guitar Pro (.gp5) tabs, early access, and song requests are over on Patreon — Merry Christmas and drop any riffs you want to see next!",
+          "likes": 1,
+          "date": null,
+          "postTitle": "Jingle Bell Rock",
+          "url": "https://www.reddit.com/user/funguitartabs/comments/1ys9s4x/jingle_bell_rock_by_bobby_helms_classic_intro/"
+        },
+        {
+          "author": "u/funguitartabs",
+          "text": "Full-song PDF & Guitar Pro (.gp5) tabs, early access, and song requests are over on Patreon — drop any riffs you want to see next!",
+          "likes": 1,
+          "date": null,
+          "postTitle": "Do I Wanna Know?",
+          "url": "https://www.reddit.com/user/funguitartabs/comments/1ys5y8b/do_i_wanna_know_by_arctic_monkeys_main_riff_3d/"
+        }
+      ],
       "recentPosts": [
         {
+          "title": "2 Mystery Christmas Songs Dropping on Christmas Day",
+          "url": "https://www.reddit.com/user/funguitartabs/comments/1yscfcr/2_mystery_christmas_songs_dropping_on_christmas/",
+          "views": 3,
+          "likes": 1,
+          "comments": 1
+        },
+        {
+          "title": "Jingle Bell Rock",
+          "url": "https://www.reddit.com/user/funguitartabs/comments/1ys9s4x/jingle_bell_rock_by_bobby_helms_classic_intro/",
+          "views": 6,
+          "likes": 1,
+          "comments": 1
+        },
+        {
+          "title": "Do I Wanna Know?",
+          "url": "https://www.reddit.com/user/funguitartabs/comments/1ys5y8b/do_i_wanna_know_by_arctic_monkeys_main_riff_3d/",
+          "views": 3,
+          "likes": 1,
+          "comments": 1
+        },
+        {
           "title": "Freakin Out",
-          "views": 23,
-          "likes": 1
+          "url": "https://www.reddit.com/user/funguitartabs/comments/1yrfmjf/freakin_out_by_dexter_and_the_moonrocks_first_8/",
+          "views": 24,
+          "likes": 1,
+          "comments": 0
         },
         {
           "title": "YKWIM?",
+          "url": "https://www.reddit.com/user/funguitartabs/comments/1yqes1y/ykwim_by_yot_club_the_main_riff_and_bass_walk_3d/",
           "views": 18,
-          "likes": 1
+          "likes": 1,
+          "comments": 0
         }
       ],
       "autoTracked": false,
       "needsBrowserCheck": false,
-      "trackingNote": "Synced from signed-in Reddit Insights (2 profile posts; Reddit does not expose saves).",
-      "checkedAt": "2026-12-23T16:06:37.648Z",
-      "browserCheckedAt": "2026-12-23T16:09:58.617Z"
+      "trackingNote": "Synced from signed-in Reddit Insights (5 profile posts; Reddit does not expose saves). All 3 comments are the account's own Patreon notes.",
+      "checkedAt": "2026-12-24T04:11:12.633Z",
+      "browserCheckedAt": "2026-12-24T04:16:03.690Z"
     },
     {
       "id": "threads",
@@ -318,9 +440,9 @@
       "url": "https://www.threads.com/@funguitartabs",
       "status": "live",
       "followers": 0,
-      "posts": 2,
+      "posts": 5,
       "metrics": {
-        "views": 3,
+        "views": 7,
         "likes": 2,
         "comments": 1,
         "shares": 0,
@@ -333,15 +455,56 @@
           "likes": 0,
           "date": null,
           "postTitle": "Freakin Out (Dexter and the Moonrocks)",
-          "url": "https://www.threads.com/@funguitartabs"
+          "url": "https://www.threads.com/@funguitartabs/post/DhRiiIxjHS3"
         }
       ],
-      "recentPosts": [],
+      "recentPosts": [
+        {
+          "id": "DhUTQJkjtk5",
+          "title": "2 mystery Christmas songs are dropping on Christmas Day…",
+          "url": "https://www.threads.com/@funguitartabs/post/DhUTQJkjtk5",
+          "views": 0,
+          "likes": 0,
+          "comments": 0
+        },
+        {
+          "id": "DhUCn3WjhFJ",
+          "title": "Jingle Bell Rock (Bobby Helms)",
+          "url": "https://www.threads.com/@funguitartabs/post/DhUCn3WjhFJ",
+          "views": 4,
+          "likes": 0,
+          "comments": 0
+        },
+        {
+          "id": "DhTs8IGjOAy",
+          "title": "Do I Wanna Know? (Arctic Monkeys)",
+          "url": "https://www.threads.com/@funguitartabs/post/DhTs8IGjOAy",
+          "views": 0,
+          "likes": 0,
+          "comments": 0
+        },
+        {
+          "id": "DhRiiIxjHS3",
+          "title": "Freakin Out (Dexter and the Moonrocks)",
+          "url": "https://www.threads.com/@funguitartabs/post/DhRiiIxjHS3",
+          "views": 3,
+          "likes": 2,
+          "comments": 1
+        },
+        {
+          "id": "DhOK12MHMIS",
+          "title": "YKWIM? (Yot Club)",
+          "url": "https://www.threads.com/@funguitartabs/post/DhOK12MHMIS",
+          "views": 0,
+          "likes": 0,
+          "comments": 0
+        }
+      ],
       "autoTracked": true,
       "needsBrowserCheck": false,
-      "trackingNote": "Synced from signed-in Threads Insights (2 posts).",
-      "checkedAt": "2026-12-23T16:06:37.649Z",
-      "browserCheckedAt": "2026-12-23T16:09:58.617Z"
+      "trackingNote": "Synced from signed-in Threads Insights (5 posts). Saves aren't shown in Threads Insights.",
+      "checkedAt": "2026-12-24T04:11:12.634Z",
+      "browserCheckedAt": "2026-12-24T04:16:03.690Z"
     },
     {
       "id": "facebook",
@@ -363,7 +526,7 @@
       "autoTracked": false,
       "needsBrowserCheck": false,
       "trackingNote": "No Facebook Page yet (setup needs Jacob's personal Facebook).",
-      "checkedAt": "2026-12-23T16:06:37.650Z"
+      "checkedAt": "2026-12-24T04:11:12.635Z"
     }
   ]
 }
