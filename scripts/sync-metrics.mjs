@@ -14,6 +14,10 @@ const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 const OUT = path.join(ROOT, "public", "data", "tracker-snapshot.json");
 const STATUS_FILE = "/workspace/guitar-handles/accounts-status.json";
 const HANDLE = "funguitartabs";
+// TikTok uses a different handle (with dots).
+const TIKTOK_HANDLE = "fun.guitar.tabs";
+const TIKTOK_URL = "https://www.tiktok.com/@" + TIKTOK_HANDLE;
+const FACEBOOK_URL = "https://www.facebook.com/funguitartabs/";
 const YT_CHANNEL = "UCM2fH5v7rDUpHLt-FE_I2Eg";
 const PATREON_CAMPAIGN = "17355956";
 const BROWSER_UA = "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0 Safari/537.36";
@@ -271,13 +275,15 @@ async function reddit(status) {
 
 // ---------------- TikTok ----------------
 async function tiktok(status) {
-  const a = base("tiktok", "TikTok", "https://www.tiktok.com/@funguitartabs", status);
+  const a = base("tiktok", "TikTok", TIKTOK_URL, status);
+  a.handle = "@" + TIKTOK_HANDLE;
   try {
-    const r = await get("https://www.tiktok.com/@funguitartabs");
+    const r = await get(TIKTOK_URL);
     const notFound = /"statusCode":10221/.test(r.text) || /Couldn.t find this account/.test(r.text);
     const m = r.text.match(/"stats":\{"followerCount":(\d+),"followingCount":\d+,"heart":\d+,"heartCount":(\d+),"videoCount":(\d+)/);
     if (notFound) {
       if (status !== "live") a.status = status; // keep blocked/pending from setup notes
+      else a.needsBrowserCheck = true; // a live account the server can't see still needs the browser numbers kept
       a.trackingNote = "TikTok says this account doesn't exist yet.";
     } else if (m) {
       a.status = "live"; a.followers = Number(m[1]); a.metrics.likes = Number(m[2]); a.posts = Number(m[3]); a.autoTracked = true;
@@ -287,7 +293,7 @@ async function tiktok(status) {
       a.needsBrowserCheck = true;
       a.trackingNote = "TikTok didn't return public profile data this run.";
     }
-  } catch { a.trackingNote = "TikTok check failed this run."; }
+  } catch { a.needsBrowserCheck = status === "live"; a.trackingNote = "TikTok check failed this run."; }
   return a;
 }
 
@@ -316,7 +322,7 @@ async function xacct(status, xJson, prev) {
 
 // ---------------- Facebook ----------------
 async function facebook(status) {
-  const a = base("facebook", "Facebook", "https://www.facebook.com/funguitartabs", status);
+  const a = base("facebook", "Facebook", FACEBOOK_URL, status);
   a.needsBrowserCheck = status === "live";
   a.trackingNote = status === "live"
     ? "Facebook needs a browser check or manual entry."
@@ -352,6 +358,21 @@ function preserveKnown(apps, prev) {
     if ((a.followers === null || a.followers === undefined) && typeof p.followers === "number") a.followers = p.followers;
     if ((a.posts === null || a.posts === undefined) && typeof p.posts === "number") a.posts = p.posts;
     if ((!a.recentPosts || a.recentPosts.length === 0) && Array.isArray(p.recentPosts) && p.recentPosts.length > 0 && p.browserCheckedAt) a.recentPosts = p.recentPosts;
+    // TikTok and Facebook numbers come only from signed-in browser checks (TikTok Studio,
+    // Meta Business Suite). A server-only run can't read them, so keep the browser-checked
+    // values as they are instead of replacing them with partial public profile totals.
+    if ((a.id === "tiktok" || a.id === "facebook") && p.browserCheckedAt && p.status === "live") {
+      a.status = "live";
+      for (const k of METRIC_KEYS) {
+        if (p.metrics && typeof p.metrics[k] === "number") { a.metrics[k] = p.metrics[k]; kept = true; }
+      }
+      if (typeof p.followers === "number") a.followers = p.followers;
+      if (typeof p.posts === "number") a.posts = p.posts;
+      if (Array.isArray(p.recentPosts) && p.recentPosts.length > 0) a.recentPosts = p.recentPosts;
+      if (Array.isArray(p.topComments)) a.topComments = p.topComments;
+      if (p.handle) a.handle = p.handle;
+      if (p.url) a.url = p.url;
+    }
     if (p.browserCheckedAt) {
       a.browserCheckedAt = p.browserCheckedAt;
       // Public preview follower counts can lag; don't replace a newer browser-checked count

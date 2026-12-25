@@ -7,13 +7,13 @@ const BROWSER_UA = "Mozilla/5.0 (compatible; FunGuitarTabsTracker/1.0)";
 const DEFAULT_ACCOUNTS = [
   { id: "youtube", platform: "YouTube", handle: DEFAULT_HANDLE, url: "https://www.youtube.com/@funguitartabs", channelId: "UCM2fH5v7rDUpHLt-FE_I2Eg" },
   { id: "patreon", platform: "Patreon", handle: DEFAULT_HANDLE, url: "https://www.patreon.com/funguitartabs", channelId: "" },
-  { id: "tiktok", platform: "TikTok", handle: DEFAULT_HANDLE, url: "https://www.tiktok.com/@funguitartabs", channelId: "" },
+  { id: "tiktok", platform: "TikTok", handle: "fun.guitar.tabs", url: "https://www.tiktok.com/@fun.guitar.tabs", channelId: "" },
   { id: "instagram", platform: "Instagram", handle: DEFAULT_HANDLE, url: "https://www.instagram.com/funguitartabs", channelId: "" },
   { id: "bluesky", platform: "Bluesky", handle: DEFAULT_HANDLE, url: "https://bsky.app/profile/funguitartabs.bsky.social", channelId: "" },
   { id: "x", platform: "X", handle: DEFAULT_HANDLE, url: "https://x.com/funguitartabs", channelId: "" },
   { id: "reddit", platform: "Reddit", handle: DEFAULT_HANDLE, url: "https://www.reddit.com/user/funguitartabs", channelId: "" },
   { id: "threads", platform: "Threads", handle: DEFAULT_HANDLE, url: "https://www.threads.net/@funguitartabs", channelId: "" },
-  { id: "facebook", platform: "Facebook", handle: DEFAULT_HANDLE, url: "https://www.facebook.com/funguitartabs", channelId: "" },
+  { id: "facebook", platform: "Facebook", handle: DEFAULT_HANDLE, url: "https://www.facebook.com/funguitartabs/", channelId: "" },
 ];
 
 const cleanHandle = (h) => String(h || DEFAULT_HANDLE).trim().replace(/^@/, "").replace(/[^A-Za-z0-9._-]/g, "") || DEFAULT_HANDLE;

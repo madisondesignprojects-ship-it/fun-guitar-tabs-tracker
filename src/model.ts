@@ -109,13 +109,13 @@ export function defaultAccounts(): Account[] {
   return [
     { ...mk("youtube", "YouTube", "core", `https://www.youtube.com/@${H}`, true), status: "live", channelId: "UCM2fH5v7rDUpHLt-FE_I2Eg" },
     { ...mk("patreon", "Patreon", "core", "https://www.patreon.com/c/funguitartabs", true), status: "live" },
-    mk("tiktok", "TikTok", "core", `https://www.tiktok.com/@${H}`, false),
+    { ...mk("tiktok", "TikTok", "core", "https://www.tiktok.com/@fun.guitar.tabs", false), handle: "fun.guitar.tabs", status: "live" },
     mk("instagram", "Instagram", "core", `https://www.instagram.com/${H}`, false),
     mk("bluesky", "Bluesky", "secondary", `https://bsky.app/profile/${H}.bsky.social`, true),
     mk("x", "X", "secondary", `https://x.com/${H}`, false),
     mk("reddit", "Reddit", "secondary", `https://www.reddit.com/user/${H}`, true),
     mk("threads", "Threads", "secondary", `https://www.threads.net/@${H}`, false),
-    mk("facebook", "Facebook", "secondary", `https://www.facebook.com/${H}`, false),
+    { ...mk("facebook", "Facebook", "secondary", "https://www.facebook.com/funguitartabs/", false), status: "live" },
   ];
 }
 

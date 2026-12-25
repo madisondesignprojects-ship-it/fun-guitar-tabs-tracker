@@ -1,13 +1,13 @@
 {
   "version": 2,
-  "lastCheckedAt": "2026-12-25T04:13:39.030Z",
-  "liveCount": 6,
+  "lastCheckedAt": "2026-12-25T10:10:00.000Z",
+  "liveCount": 8,
   "totals": {
-    "views": 117699,
-    "likes": 6899,
-    "comments": 27,
+    "views": 119181,
+    "likes": 6923,
+    "comments": 29,
     "shares": 1422,
-    "saves": 5758,
+    "saves": 5762,
     "followers": 114
   },
   "apps": [
@@ -171,24 +171,79 @@
     {
       "id": "tiktok",
       "platform": "TikTok",
-      "handle": "@funguitartabs",
-      "url": "https://www.tiktok.com/@funguitartabs",
-      "status": "blocked",
-      "followers": null,
-      "posts": null,
+      "handle": "@fun.guitar.tabs",
+      "url": "https://www.tiktok.com/@fun.guitar.tabs",
+      "status": "live",
+      "followers": 0,
+      "posts": 4,
       "metrics": {
-        "views": null,
-        "likes": null,
-        "comments": null,
-        "shares": null,
-        "saves": null
+        "views": 891,
+        "likes": 24,
+        "comments": 1,
+        "shares": 0,
+        "saves": 4
       },
-      "topComments": [],
-      "recentPosts": [],
+      "topComments": [
+        {
+          "author": "@Adro8",
+          "text": "So wrong",
+          "likes": 0,
+          "date": null,
+          "postTitle": "Do I Wanna Know? — Arctic Monkeys",
+          "url": "https://www.tiktok.com/@fun.guitar.tabs/video/7722629462730247437"
+        }
+      ],
+      "recentPosts": [
+        {
+          "id": "7722678310353800479",
+          "title": "Jingle Bell Rock — Bobby Helms",
+          "url": "https://www.tiktok.com/@fun.guitar.tabs/video/7722678310353800479",
+          "date": "2026-12-23",
+          "views": 234,
+          "likes": 7,
+          "comments": 0,
+          "shares": 0,
+          "saves": 1
+        },
+        {
+          "id": "7722629462730247437",
+          "title": "Do I Wanna Know? — Arctic Monkeys",
+          "url": "https://www.tiktok.com/@fun.guitar.tabs/video/7722629462730247437",
+          "date": "2026-12-23",
+          "views": 216,
+          "likes": 3,
+          "comments": 1,
+          "shares": 0,
+          "saves": 0
+        },
+        {
+          "id": "7722286952094960927",
+          "title": "How to play \"Freakin Out\" — Dexter and the Moonrocks",
+          "url": "https://www.tiktok.com/@fun.guitar.tabs/video/7722286952094960927",
+          "date": "2026-12-22",
+          "views": 237,
+          "likes": 7,
+          "comments": 0,
+          "shares": 0,
+          "saves": 1
+        },
+        {
+          "id": "7721986398366027021",
+          "title": "YKWIM? by Yot Club",
+          "url": "https://www.tiktok.com/@fun.guitar.tabs/video/7721986398366027021",
+          "date": "2026-12-21",
+          "views": 204,
+          "likes": 7,
+          "comments": 0,
+          "shares": 0,
+          "saves": 2
+        }
+      ],
       "autoTracked": false,
       "needsBrowserCheck": false,
-      "trackingNote": "TikTok says this account doesn't exist yet.",
-      "checkedAt": "2026-12-25T04:10:10.364Z"
+      "trackingNote": "Synced from signed-in TikTok Studio and video pages (4 videos; Freakin Out: 237 views; Jingle Bell Rock: 234 views; Do I Wanna Know?: 216 views; YKWIM?: 204 views).",
+      "checkedAt": "2026-12-25T10:10:00.000Z",
+      "browserCheckedAt": "2026-12-25T10:10:00.000Z"
     },
     {
       "id": "instagram",
@@ -518,23 +573,56 @@
       "id": "facebook",
       "platform": "Facebook",
       "handle": "@funguitartabs",
-      "url": "https://www.facebook.com/funguitartabs",
-      "status": "needs_user",
-      "followers": null,
-      "posts": null,
+      "url": "https://www.facebook.com/funguitartabs/",
+      "status": "live",
+      "followers": 0,
+      "posts": 2,
       "metrics": {
-        "views": null,
-        "likes": null,
-        "comments": null,
-        "shares": null,
-        "saves": null
+        "views": 591,
+        "likes": 0,
+        "comments": 1,
+        "shares": 0,
+        "saves": 0
       },
-      "topComments": [],
-      "recentPosts": [],
+      "topComments": [
+        {
+          "author": "Cynthia Cotter",
+          "text": "Any in Latin",
+          "likes": 0,
+          "date": null,
+          "postTitle": "2 mystery Christmas songs are dropping on Christmas Day…",
+          "url": "https://www.facebook.com/funguitartabs/posts/pfbid032TKzmPX4FLDE1LXK35W8d4UqQeUe1hhdWqSpQNEGwFW1eQXYXAUsS8pCKqq5YEtGl"
+        }
+      ],
+      "recentPosts": [
+        {
+          "id": "1597617128840929",
+          "title": "Jingle Bell Rock Reel",
+          "url": "https://www.facebook.com/reel/1597617128840929/",
+          "date": "2026-12-24",
+          "views": 52,
+          "likes": 0,
+          "comments": 0,
+          "shares": 0,
+          "saves": 0
+        },
+        {
+          "id": "pfbid032TKzmPX4FLDE1LXK35W8d4UqQeUe1hhdWqSpQNEGwFW1eQXYXAUsS8pCKqq5YEtGl",
+          "title": "2 mystery Christmas songs are dropping on Christmas Day…",
+          "url": "https://www.facebook.com/funguitartabs/posts/pfbid032TKzmPX4FLDE1LXK35W8d4UqQeUe1hhdWqSpQNEGwFW1eQXYXAUsS8pCKqq5YEtGl",
+          "date": "2026-12-23",
+          "views": 539,
+          "likes": 0,
+          "comments": 1,
+          "shares": 0,
+          "saves": 0
+        }
+      ],
       "autoTracked": false,
       "needsBrowserCheck": false,
-      "trackingNote": "No Facebook Page yet (setup needs Jacob's personal Facebook).",
-      "checkedAt": "2026-12-25T04:10:10.371Z"
+      "trackingNote": "Synced from signed-in Meta Business Suite Content (2 content posts live: Mystery Christmas photo 539 views, Jingle Bell Rock Reel 52 views; 3 Reels scheduled Dec 25–27).",
+      "checkedAt": "2026-12-25T10:10:00.000Z",
+      "browserCheckedAt": "2026-12-25T10:10:00.000Z"
     }
   ]
 }
