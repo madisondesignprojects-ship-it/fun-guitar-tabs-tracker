@@ -1,14 +1,14 @@
 {
   "version": 2,
-  "lastCheckedAt": "2026-12-25T16:27:11.181Z",
+  "lastCheckedAt": "2026-12-26T04:17:24.638Z",
   "liveCount": 8,
   "totals": {
-    "views": 122452,
-    "likes": 7134,
-    "comments": 34,
-    "shares": 1486,
-    "saves": 5914,
-    "followers": 118
+    "views": 133393,
+    "likes": 7636,
+    "comments": 41,
+    "shares": 1590,
+    "saves": 6205,
+    "followers": 126
   },
   "apps": [
     {
@@ -18,11 +18,11 @@
       "url": "https://www.youtube.com/@funguitartabs",
       "status": "live",
       "followers": 3,
-      "posts": 4,
+      "posts": 6,
       "metrics": {
-        "views": 5406,
-        "likes": 77,
-        "comments": 6,
+        "views": 6788,
+        "likes": 95,
+        "comments": 8,
         "shares": null,
         "saves": null
       },
@@ -31,7 +31,7 @@
           "author": "@MiguResearchInstitute",
           "text": "Nice",
           "likes": 1,
-          "date": "2026-12-23T00:00:00.000Z",
+          "date": "2026-12-22T00:00:00.000Z",
           "postTitle": "YKWIM? by Yot Club, the main riff, every note on the fretboard 🎸 #shorts",
           "url": "https://www.youtube.com/watch?v=8kTw5ReQgi4"
         },
@@ -39,9 +39,25 @@
           "author": "@squibman",
           "text": "Thanks! Doing our best.",
           "likes": 1,
-          "date": "2026-12-23T00:00:00.000Z",
+          "date": "2026-12-22T00:00:00.000Z",
           "postTitle": "YKWIM? by Yot Club, the main riff, every note on the fretboard 🎸 #shorts",
           "url": "https://www.youtube.com/watch?v=8kTw5ReQgi4"
+        },
+        {
+          "author": "@funguitartabs",
+          "text": "Song: Carol of the Bells (Rock Guitar) 🎄⚡ Support our dream of teaching guitar full-time & grab the printable 1-page PDF tab on Patreon: https://www.patreon.com/c/funguitartabs",
+          "likes": 0,
+          "date": "2026-12-25T22:00:00.000Z",
+          "postTitle": "Carol of the Bells (Rock Guitar) — Easy 3D Guitar Tab 🎄⚡ #shorts",
+          "url": "https://www.youtube.com/watch?v=0QdydlCK0YU"
+        },
+        {
+          "author": "@funguitartabs",
+          "text": "Song: Last Christmas — Wham! 🎄🎸 Help support our dream of teaching guitar full-time on Patreon — grab the 1-page printable PDF tab + full versions & song requests: patreon.com/c/funguitartabs",
+          "likes": 0,
+          "date": "2026-12-25T22:00:00.000Z",
+          "postTitle": "Last Christmas (Wham!) — 3D Animated Guitar Tabs! 🎄🎸 #shorts #guitar",
+          "url": "https://www.youtube.com/watch?v=9Vsv4tRbfAc"
         },
         {
           "author": "@funguitartabs",
@@ -50,31 +66,33 @@
           "date": "2026-12-25T11:00:00.000Z",
           "postTitle": "Jingle Bell Rock — Bobby Helms (3D Guitar Tab) #guitar #christmas #guitartabs",
           "url": "https://www.youtube.com/watch?v=QEcKab0xWLw"
-        },
-        {
-          "author": "@funguitartabs",
-          "text": "Printable 1-page PDF guitar tab + full versions & song requests on Patreon: patreon.com/c/funguitartabs 🎸🔥",
-          "likes": 0,
-          "date": "2026-12-25T11:00:00.000Z",
-          "postTitle": "Do I Wanna Know? — Arctic Monkeys (3D Guitar Tab) #guitar #arcticmonkeys #guitartabs",
-          "url": "https://www.youtube.com/watch?v=zaD95GVWTPg"
-        },
-        {
-          "author": "@greenfreeman_switided",
-          "text": "Wheres the AI tag?",
-          "likes": 0,
-          "date": "2026-12-24T00:00:00.000Z",
-          "postTitle": "Freakin Out - Dexter and the Moonrocks (3D Guitar Tab) #shorts #guitartabs",
-          "url": "https://www.youtube.com/watch?v=L4cx9xTxW4M"
         }
       ],
       "recentPosts": [
+        {
+          "id": "0QdydlCK0YU",
+          "title": "Carol of the Bells (Rock Guitar) — Easy 3D Guitar Tab 🎄⚡ #shorts",
+          "url": "https://www.youtube.com/watch?v=0QdydlCK0YU",
+          "date": "2026-12-25",
+          "views": 516,
+          "likes": 7,
+          "comments": 1
+        },
+        {
+          "id": "9Vsv4tRbfAc",
+          "title": "Last Christmas (Wham!) — 3D Animated Guitar Tabs! 🎄🎸 #shorts #guitar",
+          "url": "https://www.youtube.com/watch?v=9Vsv4tRbfAc",
+          "date": "2026-12-25",
+          "views": 806,
+          "likes": 11,
+          "comments": 1
+        },
         {
           "id": "QEcKab0xWLw",
           "title": "Jingle Bell Rock — Bobby Helms (3D Guitar Tab) #guitar #christmas #guitartabs",
           "url": "https://www.youtube.com/watch?v=QEcKab0xWLw",
           "date": "2026-12-24",
-          "views": 1246,
+          "views": 1260,
           "likes": 13,
           "comments": 1
         },
@@ -83,7 +101,7 @@
           "title": "Do I Wanna Know? — Arctic Monkeys (3D Guitar Tab) #guitar #arcticmonkeys #guitartabs",
           "url": "https://www.youtube.com/watch?v=zaD95GVWTPg",
           "date": "2026-12-23",
-          "views": 1275,
+          "views": 1286,
           "likes": 15,
           "comments": 1
         },
@@ -92,7 +110,7 @@
           "title": "Freakin Out - Dexter and the Moonrocks (3D Guitar Tab) #shorts #guitartabs",
           "url": "https://www.youtube.com/watch?v=L4cx9xTxW4M",
           "date": "2026-12-23",
-          "views": 1370,
+          "views": 1397,
           "likes": 12,
           "comments": 1
         },
@@ -101,7 +119,7 @@
           "title": "YKWIM? by Yot Club, the main riff, every note on the fretboard 🎸 #shorts",
           "url": "https://www.youtube.com/watch?v=8kTw5ReQgi4",
           "date": "2026-12-21",
-          "views": 1515,
+          "views": 1523,
           "likes": 37,
           "comments": 3
         }
@@ -109,7 +127,7 @@
       "autoTracked": true,
       "needsBrowserCheck": false,
       "trackingNote": "Auto-synced from the public YouTube channel (video list, views, likes, comments). Shares and saves aren't public on YouTube.",
-      "checkedAt": "2026-12-25T16:14:59.295Z",
+      "checkedAt": "2026-12-26T04:07:12.185Z",
       "channelId": "UCM2fH5v7rDUpHLt-FE_I2Eg"
     },
     {
@@ -119,7 +137,7 @@
       "url": "https://www.patreon.com/c/funguitartabs",
       "status": "live",
       "followers": 1,
-      "posts": 7,
+      "posts": 9,
       "metrics": {
         "views": null,
         "likes": 1,
@@ -184,12 +202,28 @@
           "date": "2026-12-25T10:53:42.000+00:00",
           "likes": 0,
           "comments": 0
+        },
+        {
+          "id": "179378780",
+          "title": "Last Christmas (Wham!) — Full 3D Guitar Tabs + Printable PDF 🎄🎸",
+          "url": "https://www.patreon.com/funguitartabs/posts/last-christmas-179378780",
+          "date": "2026-12-25T21:28:13.000+00:00",
+          "likes": 0,
+          "comments": 0
+        },
+        {
+          "id": "179379317",
+          "title": "Carol of the Bells (Rock Guitar) — 3D Tabs + Printable 1-Page PDF",
+          "url": "https://www.patreon.com/funguitartabs/posts/carol-of-bells-1-179379317",
+          "date": "2026-12-25T21:37:02.000+00:00",
+          "likes": 0,
+          "comments": 0
         }
       ],
       "autoTracked": true,
       "needsBrowserCheck": false,
       "trackingNote": "Auto-synced from Patreon's public page data (members, posts, likes, comments). Views, shares and saves aren't public.",
-      "checkedAt": "2026-12-25T16:14:59.363Z",
+      "checkedAt": "2026-12-26T04:07:12.250Z",
       "paidMembers": 0
     },
     {
@@ -198,17 +232,39 @@
       "handle": "@fun.guitar.tabs",
       "url": "https://www.tiktok.com/@fun.guitar.tabs",
       "status": "live",
-      "followers": 0,
-      "posts": 4,
+      "followers": 1,
+      "posts": 6,
       "metrics": {
-        "views": 898,
-        "likes": 24,
+        "views": 1458,
+        "likes": 37,
         "comments": 0,
         "shares": 0,
-        "saves": 4
+        "saves": 10
       },
       "topComments": [],
       "recentPosts": [
+        {
+          "id": "7723360287579016461",
+          "title": "Carol of the Bells",
+          "url": "https://www.tiktok.com/@fun.guitar.tabs/video/7723360287579016461",
+          "date": "2026-12-25",
+          "views": 270,
+          "likes": 6,
+          "comments": 0,
+          "shares": 0,
+          "saves": 3
+        },
+        {
+          "id": "7723358073812684046",
+          "title": "Last Christmas — Wham!",
+          "url": "https://www.tiktok.com/@fun.guitar.tabs/video/7723358073812684046",
+          "date": "2026-12-25",
+          "views": 269,
+          "likes": 7,
+          "comments": 0,
+          "shares": 0,
+          "saves": 2
+        },
         {
           "id": "7722678310353800479",
           "title": "Jingle Bell Rock — Bobby Helms",
@@ -236,11 +292,11 @@
           "title": "How to play \"Freakin Out\" — Dexter and the Moonrocks",
           "url": "https://www.tiktok.com/@fun.guitar.tabs/video/7722286952094960927",
           "date": "2026-12-22",
-          "views": 238,
+          "views": 259,
           "likes": 7,
           "comments": 0,
           "shares": 0,
-          "saves": 1
+          "saves": 2
         },
         {
           "id": "7721986398366027021",
@@ -256,9 +312,9 @@
       ],
       "autoTracked": false,
       "needsBrowserCheck": false,
-      "trackingNote": "Synced from signed-in TikTok Studio and video pages (4 videos; Freakin Out: 238 views; Jingle Bell Rock: 235 views; Do I Wanna Know?: 218 views; YKWIM?: 207 views). The earlier @Adro8 comment is no longer shown.",
-      "checkedAt": "2026-12-25T16:27:11.181Z",
-      "browserCheckedAt": "2026-12-25T16:27:11.181Z"
+      "trackingNote": "Synced from signed-in TikTok Studio and video pages (6 videos; Carol of the Bells: 270 views; Last Christmas: 269 views; Freakin Out: 259 views; Jingle Bell Rock: 235 views; Do I Wanna Know?: 218 views; YKWIM?: 207 views). Studio's Posts tab said 7, but only these 6 videos were listed.",
+      "checkedAt": "2026-12-26T04:07:12.251Z",
+      "browserCheckedAt": "2026-12-26T04:17:24.638Z"
     },
     {
       "id": "instagram",
@@ -266,20 +322,20 @@
       "handle": "@funguitartabs",
       "url": "https://www.instagram.com/funguitartabs/",
       "status": "live",
-      "followers": 114,
-      "posts": 5,
+      "followers": 119,
+      "posts": 7,
       "metrics": {
-        "views": 115466,
-        "likes": 7025,
-        "comments": 23,
-        "shares": 1486,
-        "saves": 5910
+        "views": 123880,
+        "likes": 7490,
+        "comments": 26,
+        "shares": 1590,
+        "saves": 6191
       },
       "topComments": [
         {
           "author": "@guitar_addicted94",
           "text": "Hypergamy",
-          "likes": 213,
+          "likes": 217,
           "date": null,
           "postTitle": "YKWIM? (Yot Club)",
           "url": "https://www.instagram.com/funguitartabs/reel/DhOKqQhTGFJ/"
@@ -293,16 +349,16 @@
           "url": "https://www.instagram.com/funguitartabs/reel/DhOKqQhTGFJ/"
         },
         {
-          "author": "@galaxyz1ny",
-          "text": "ah man",
+          "author": "@jayvanillaicetee",
+          "text": "@guitar_addicted94 bro our comment is so good, we're gonna blow up",
           "likes": 5,
           "date": null,
           "postTitle": "YKWIM? (Yot Club)",
           "url": "https://www.instagram.com/funguitartabs/reel/DhOKqQhTGFJ/"
         },
         {
-          "author": "@jayvanillaicetee",
-          "text": "@guitar_addicted94 bro our comment is so good, we're gonna blow up",
+          "author": "@galaxyz1ny",
+          "text": "ah man",
           "likes": 5,
           "date": null,
           "postTitle": "YKWIM? (Yot Club)",
@@ -319,10 +375,30 @@
       ],
       "recentPosts": [
         {
+          "id": "DhYwqwpza6w",
+          "title": "Merry Christmas! Mystery Song #1: Carol of the Bells (Rock Guitar)",
+          "url": "https://www.instagram.com/funguitartabs/reel/DhYwqwpza6w/",
+          "views": 1617,
+          "likes": 63,
+          "comments": 1,
+          "shares": 10,
+          "saves": 31
+        },
+        {
+          "id": "DhYvtQMzGfK",
+          "title": "Merry Christmas! Mystery Song #2: Last Christmas by Wham!",
+          "url": "https://www.instagram.com/funguitartabs/reel/DhYvtQMzGfK/",
+          "views": 1398,
+          "likes": 24,
+          "comments": 1,
+          "shares": 3,
+          "saves": 20
+        },
+        {
           "id": "DhUTJECTeSy",
           "title": "2 mystery Christmas songs are dropping on Christmas Day…",
           "url": "https://www.instagram.com/funguitartabs/p/DhUTJECTeSy/",
-          "views": 14,
+          "views": 15,
           "likes": 1,
           "comments": 0,
           "shares": 0,
@@ -332,7 +408,7 @@
           "id": "DhUCiIizXRw",
           "title": "Jingle Bell Rock – Bobby Helms",
           "url": "https://www.instagram.com/funguitartabs/reel/DhUCiIizXRw/",
-          "views": 3292,
+          "views": 3308,
           "likes": 105,
           "comments": 2,
           "shares": 8,
@@ -342,38 +418,38 @@
           "id": "DhTtjT1T34G",
           "title": "Do I Wanna Know? – Arctic Monkeys",
           "url": "https://www.instagram.com/funguitartabs/reel/DhTtjT1T34G/",
-          "views": 6670,
-          "likes": 536,
+          "views": 6883,
+          "likes": 546,
           "comments": 3,
           "shares": 59,
-          "saves": 326
+          "saves": 331
         },
         {
           "id": "DhRicYhTxzf",
           "title": "Freakin Out (Dexter and the Moonrocks)",
           "url": "https://www.instagram.com/funguitartabs/reel/DhRicYhTxzf/",
-          "views": 1561,
+          "views": 1583,
           "likes": 59,
           "comments": 0,
-          "shares": 6,
+          "shares": 7,
           "saves": 20
         },
         {
           "id": "DhOKqQhTGFJ",
           "title": "YKWIM? (Yot Club)",
           "url": "https://www.instagram.com/funguitartabs/reel/DhOKqQhTGFJ/",
-          "views": 103929,
-          "likes": 6324,
-          "comments": 18,
-          "shares": 1413,
-          "saves": 5516
+          "views": 109076,
+          "likes": 6692,
+          "comments": 19,
+          "shares": 1503,
+          "saves": 5741
         }
       ],
-      "autoTracked": false,
+      "autoTracked": true,
       "needsBrowserCheck": false,
-      "trackingNote": "Synced from signed-in Instagram Insights (5 posts; YKWIM?: 103,929 views; Do I Wanna Know?: 6,670 views; Jingle Bell Rock: 3,292 views; Freakin Out: 1,561 views; mystery Christmas post: 14 views).",
-      "checkedAt": "2026-12-25T16:27:11.181Z",
-      "browserCheckedAt": "2026-12-25T16:27:11.181Z"
+      "trackingNote": "Synced from signed-in Instagram Insights (7 posts; YKWIM?: 109,076 views; Do I Wanna Know?: 6,883 views; Jingle Bell Rock: 3,308 views; Carol of the Bells: 1,617 views; Freakin Out: 1,583 views; Last Christmas: 1,398 views; mystery Christmas post: 15 views).",
+      "checkedAt": "2026-12-26T04:07:12.252Z",
+      "browserCheckedAt": "2026-12-26T04:17:24.638Z"
     },
     {
       "id": "bluesky",
@@ -395,7 +471,7 @@
       "autoTracked": true,
       "needsBrowserCheck": false,
       "trackingNote": "Auto-synced from the public Bluesky API. Bluesky doesn't show views or saves publicly.",
-      "checkedAt": "2026-12-25T16:14:59.367Z"
+      "checkedAt": "2026-12-26T04:07:12.253Z"
     },
     {
       "id": "x",
@@ -417,7 +493,7 @@
       "autoTracked": false,
       "needsBrowserCheck": false,
       "trackingNote": "X reports no account with this handle.",
-      "checkedAt": "2026-12-24T16:07:58.485Z"
+      "checkedAt": "2026-12-26T04:07:10.885Z"
     },
     {
       "id": "reddit",
@@ -426,15 +502,31 @@
       "url": "https://www.reddit.com/user/funguitartabs/",
       "status": "live",
       "followers": 0,
-      "posts": 5,
+      "posts": 7,
       "metrics": {
-        "views": 79,
-        "likes": 5,
-        "comments": 3,
+        "views": 90,
+        "likes": 7,
+        "comments": 5,
         "shares": 0,
         "saves": null
       },
       "topComments": [
+        {
+          "author": "u/funguitartabs",
+          "text": "Follow for daily easy tabs! Support our dream of teaching guitar full-time & grab the printable 1-page PDF tab on Patreon: https://www.patreon.com/c/funguitartabs",
+          "likes": 1,
+          "date": null,
+          "postTitle": "Carol of the Bells",
+          "url": "https://www.reddit.com/user/funguitartabs/comments/1ytkmqj/merry_christmas_3d_guitar_tab_carol_of_the_bells/"
+        },
+        {
+          "author": "u/funguitartabs",
+          "text": "Follow for daily easy tabs! Support our dream of teaching guitar full-time & grab the printable 1-page PDF tab on Patreon: https://www.patreon.com/c/funguitartabs",
+          "likes": 1,
+          "date": null,
+          "postTitle": "Last Christmas",
+          "url": "https://www.reddit.com/user/funguitartabs/comments/1ytkm51/merry_christmas_3d_guitar_tab_last_christmas_wham/"
+        },
         {
           "author": "u/funguitartabs",
           "text": "Quick holiday heads-up! We're dropping 2 mystery Christmas songs on Christmas Day so you can grab your guitar and play along with family. Drop your guesses below and let us know what songs you want to see tabbed next!",
@@ -461,6 +553,20 @@
         }
       ],
       "recentPosts": [
+        {
+          "title": "Carol of the Bells",
+          "url": "https://www.reddit.com/user/funguitartabs/comments/1ytkmqj/merry_christmas_3d_guitar_tab_carol_of_the_bells/",
+          "views": 7,
+          "likes": 1,
+          "comments": 1
+        },
+        {
+          "title": "Last Christmas",
+          "url": "https://www.reddit.com/user/funguitartabs/comments/1ytkm51/merry_christmas_3d_guitar_tab_last_christmas_wham/",
+          "views": 4,
+          "likes": 1,
+          "comments": 1
+        },
         {
           "title": "2 Mystery Christmas Songs Dropping on Christmas Day",
           "url": "https://www.reddit.com/user/funguitartabs/comments/1yscfcr/2_mystery_christmas_songs_dropping_on_christmas/",
@@ -499,9 +605,9 @@
       ],
       "autoTracked": false,
       "needsBrowserCheck": false,
-      "trackingNote": "Synced from signed-in Reddit Insights (5 profile posts; Reddit does not expose saves). All 3 comments are the account's own Patreon notes.",
-      "checkedAt": "2026-12-25T16:27:11.181Z",
-      "browserCheckedAt": "2026-12-25T16:27:11.181Z"
+      "trackingNote": "Synced from signed-in Reddit Insights (7 profile posts; Reddit does not expose saves). All 5 comments are the account's own Patreon notes.",
+      "checkedAt": "2026-12-26T04:07:12.254Z",
+      "browserCheckedAt": "2026-12-26T04:17:24.638Z"
     },
     {
       "id": "threads",
@@ -510,9 +616,9 @@
       "url": "https://www.threads.com/@funguitartabs",
       "status": "live",
       "followers": 0,
-      "posts": 5,
+      "posts": 7,
       "metrics": {
-        "views": 9,
+        "views": 10,
         "likes": 2,
         "comments": 1,
         "shares": 0,
@@ -529,6 +635,22 @@
         }
       ],
       "recentPosts": [
+        {
+          "id": "DhYxqIfF6X4",
+          "title": "Merry Christmas! Mystery Song #1: Carol of the Bells (Rock Guitar)",
+          "url": "https://www.threads.com/@funguitartabs/post/DhYxqIfF6X4",
+          "views": 1,
+          "likes": 0,
+          "comments": 0
+        },
+        {
+          "id": "DhYxo3MJRAz",
+          "title": "Merry Christmas! Mystery Song #2: Last Christmas by Wham!",
+          "url": "https://www.threads.com/@funguitartabs/post/DhYxo3MJRAz",
+          "views": 0,
+          "likes": 0,
+          "comments": 0
+        },
         {
           "id": "DhUTQJkjtk5",
           "title": "2 mystery Christmas songs are dropping on Christmas Day…",
@@ -572,9 +694,9 @@
       ],
       "autoTracked": true,
       "needsBrowserCheck": false,
-      "trackingNote": "Synced from signed-in Threads Insights (5 posts). Saves aren't shown in Threads Insights.",
-      "checkedAt": "2026-12-25T16:14:59.369Z",
-      "browserCheckedAt": "2026-12-25T16:27:11.181Z"
+      "trackingNote": "Synced from signed-in Threads Insights (7 posts). Only Freakin Out showed raw likes (2) and 1 reply; other posts showed no like counts. Saves aren't shown in Threads Insights.",
+      "checkedAt": "2026-12-26T04:07:12.255Z",
+      "browserCheckedAt": "2026-12-26T04:17:24.638Z"
     },
     {
       "id": "facebook",
@@ -582,14 +704,14 @@
       "handle": "@funguitartabs",
       "url": "https://www.facebook.com/funguitartabs/",
       "status": "live",
-      "followers": 0,
-      "posts": 2,
+      "followers": 2,
+      "posts": 5,
       "metrics": {
-        "views": 594,
-        "likes": 0,
+        "views": 1167,
+        "likes": 4,
         "comments": 1,
         "shares": 0,
-        "saves": 0
+        "saves": 4
       },
       "topComments": [
         {
@@ -603,11 +725,38 @@
       ],
       "recentPosts": [
         {
+          "title": "Mystery Song #1: Carol of the Bells Reel",
+          "date": "2026-12-25",
+          "views": 194,
+          "likes": 3,
+          "comments": 0,
+          "shares": 0,
+          "saves": 3
+        },
+        {
+          "title": "Mystery Song #2: Last Christmas by Wham! Reel",
+          "date": "2026-12-25",
+          "views": 127,
+          "likes": 1,
+          "comments": 0,
+          "shares": 0,
+          "saves": 0
+        },
+        {
+          "title": "Do I Wanna Know? — Arctic Monkeys Reel",
+          "date": "2026-12-25",
+          "views": 237,
+          "likes": 0,
+          "comments": 0,
+          "shares": 0,
+          "saves": 1
+        },
+        {
           "id": "1597617128840929",
           "title": "Jingle Bell Rock Reel",
           "url": "https://www.facebook.com/reel/1597617128840929/",
           "date": "2026-12-24",
-          "views": 54,
+          "views": 64,
           "likes": 0,
           "comments": 0,
           "shares": 0,
@@ -618,7 +767,7 @@
           "title": "2 mystery Christmas songs are dropping on Christmas Day…",
           "url": "https://www.facebook.com/funguitartabs/posts/pfbid032TKzmPX4FLDE1LXK35W8d4UqQeUe1hhdWqSpQNEGwFW1eQXYXAUsS8pCKqq5YEtGl",
           "date": "2026-12-23",
-          "views": 540,
+          "views": 545,
           "likes": 0,
           "comments": 1,
           "shares": 0,
@@ -627,9 +776,9 @@
       ],
       "autoTracked": false,
       "needsBrowserCheck": false,
-      "trackingNote": "Synced from signed-in Meta Business Suite Content (2 content posts live: Mystery Christmas photo 540 views, Jingle Bell Rock Reel 54 views; 3 Reels still scheduled: Do I Wanna Know? Dec 25 11:00 AM, Freakin Out Dec 26, YKWIM? Dec 27).",
-      "checkedAt": "2026-12-25T16:27:11.181Z",
-      "browserCheckedAt": "2026-12-25T16:27:11.181Z"
+      "trackingNote": "Synced from signed-in Meta Business Suite Content (5 content posts live: Mystery Christmas photo 545 views, Do I Wanna Know? Reel 237 views, Carol of the Bells Reel 194 views, Last Christmas Reel 127 views, Jingle Bell Rock Reel 64 views; 2 Reels still scheduled: Freakin Out Dec 26, YKWIM? Dec 27). Profile and cover photo updates are not counted.",
+      "checkedAt": "2026-12-26T04:07:12.256Z",
+      "browserCheckedAt": "2026-12-26T04:17:24.638Z"
     }
   ]
 }
