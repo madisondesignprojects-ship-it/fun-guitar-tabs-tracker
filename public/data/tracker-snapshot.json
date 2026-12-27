@@ -1,13 +1,13 @@
 {
   "version": 2,
-  "lastCheckedAt": "2026-12-27T04:19:23.194Z",
+  "lastCheckedAt": "2026-12-27T16:19:34.014346Z",
   "liveCount": 8,
   "totals": {
-    "views": 146090,
-    "likes": 8393,
-    "comments": 41,
+    "views": 147135,
+    "likes": 8417,
+    "comments": 43,
     "shares": 1794,
-    "saves": 6677,
+    "saves": 6686,
     "followers": 144
   },
   "apps": [
@@ -18,11 +18,11 @@
       "url": "https://www.youtube.com/@funguitartabs",
       "status": "live",
       "followers": 3,
-      "posts": 6,
+      "posts": 7,
       "metrics": {
-        "views": 8053,
-        "likes": 107,
-        "comments": 8,
+        "views": 8739,
+        "likes": 111,
+        "comments": 9,
         "shares": null,
         "saves": null
       },
@@ -31,7 +31,7 @@
           "author": "@MiguResearchInstitute",
           "text": "Nice",
           "likes": 1,
-          "date": "2026-12-22T00:00:00.000Z",
+          "date": "2026-12-23T00:00:00Z",
           "postTitle": "YKWIM? by Yot Club, the main riff, every note on the fretboard 🎸 #shorts",
           "url": "https://www.youtube.com/watch?v=8kTw5ReQgi4"
         },
@@ -39,42 +39,51 @@
           "author": "@squibman",
           "text": "Thanks! Doing our best.",
           "likes": 1,
-          "date": "2026-12-22T00:00:00.000Z",
+          "date": "2026-12-23T00:00:00Z",
           "postTitle": "YKWIM? by Yot Club, the main riff, every note on the fretboard 🎸 #shorts",
           "url": "https://www.youtube.com/watch?v=8kTw5ReQgi4"
+        },
+        {
+          "author": "@greenfreeman_switided",
+          "text": "Wheres the AI tag?",
+          "likes": 0,
+          "date": "2026-12-24T00:00:00Z",
+          "postTitle": "Freakin Out - Dexter and the Moonrocks (3D Guitar Tab) #shorts #guitartabs",
+          "url": "https://www.youtube.com/watch?v=L4cx9xTxW4M"
+        },
+        {
+          "author": "@funguitartabs",
+          "text": "Printable 1-page PDF tab for So Far So Fake (Pierce the Veil) + full tabs & song requests on Patreon: https://www.patreon.com/c/funguitartabs — thank you for supporting our dream of teaching guitar full-time! What riff should we tab next?",
+          "likes": 0,
+          "date": "2026-12-27T05:00:00Z",
+          "postTitle": "So Far So Fake - Pierce the Veil Easy 3D Guitar Tab (Drop D) #shorts",
+          "url": "https://www.youtube.com/watch?v=fSZgHqAiBLw"
         },
         {
           "author": "@funguitartabs",
           "text": "Song: Carol of the Bells (Rock Guitar) 🎄⚡ Support our dream of teaching guitar full-time & grab the printable 1-page PDF tab on Patreon: https://www.patreon.com/c/funguitartabs",
           "likes": 0,
-          "date": "2026-12-26T00:00:00.000Z",
+          "date": "2026-12-27T00:00:00Z",
           "postTitle": "Carol of the Bells (Rock Guitar) — Easy 3D Guitar Tab 🎄⚡ #shorts",
           "url": "https://www.youtube.com/watch?v=0QdydlCK0YU"
-        },
-        {
-          "author": "@funguitartabs",
-          "text": "Song: Last Christmas — Wham! 🎄🎸 Help support our dream of teaching guitar full-time on Patreon — grab the 1-page printable PDF tab + full versions & song requests: patreon.com/c/funguitartabs",
-          "likes": 0,
-          "date": "2026-12-26T00:00:00.000Z",
-          "postTitle": "Last Christmas (Wham!) — 3D Animated Guitar Tabs! 🎄🎸 #shorts #guitar",
-          "url": "https://www.youtube.com/watch?v=9Vsv4tRbfAc"
-        },
-        {
-          "author": "@funguitartabs",
-          "text": "Printable 1-page PDF guitar tab + full versions & song requests on Patreon: patreon.com/c/funguitartabs 🎸🔥",
-          "likes": 0,
-          "date": "2026-12-26T00:00:00.000Z",
-          "postTitle": "Jingle Bell Rock — Bobby Helms (3D Guitar Tab) #guitar #christmas #guitartabs",
-          "url": "https://www.youtube.com/watch?v=QEcKab0xWLw"
         }
       ],
       "recentPosts": [
+        {
+          "id": "fSZgHqAiBLw",
+          "title": "So Far So Fake - Pierce the Veil Easy 3D Guitar Tab (Drop D) #shorts",
+          "url": "https://www.youtube.com/watch?v=fSZgHqAiBLw",
+          "date": "2026-12-27",
+          "views": 535,
+          "likes": 3,
+          "comments": 1
+        },
         {
           "id": "0QdydlCK0YU",
           "title": "Carol of the Bells (Rock Guitar) — Easy 3D Guitar Tab 🎄⚡ #shorts",
           "url": "https://www.youtube.com/watch?v=0QdydlCK0YU",
           "date": "2026-12-25",
-          "views": 1319,
+          "views": 1344,
           "likes": 18,
           "comments": 1
         },
@@ -83,8 +92,8 @@
           "title": "Last Christmas (Wham!) — 3D Animated Guitar Tabs! 🎄🎸 #shorts #guitar",
           "url": "https://www.youtube.com/watch?v=9Vsv4tRbfAc",
           "date": "2026-12-25",
-          "views": 1110,
-          "likes": 11,
+          "views": 1218,
+          "likes": 12,
           "comments": 1
         },
         {
@@ -92,7 +101,7 @@
           "title": "Jingle Bell Rock — Bobby Helms (3D Guitar Tab) #guitar #christmas #guitartabs",
           "url": "https://www.youtube.com/watch?v=QEcKab0xWLw",
           "date": "2026-12-24",
-          "views": 1346,
+          "views": 1338,
           "likes": 14,
           "comments": 1
         },
@@ -101,7 +110,7 @@
           "title": "Do I Wanna Know? — Arctic Monkeys (3D Guitar Tab) #guitar #arcticmonkeys #guitartabs",
           "url": "https://www.youtube.com/watch?v=zaD95GVWTPg",
           "date": "2026-12-23",
-          "views": 1290,
+          "views": 1292,
           "likes": 15,
           "comments": 1
         },
@@ -110,7 +119,7 @@
           "title": "Freakin Out - Dexter and the Moonrocks (3D Guitar Tab) #shorts #guitartabs",
           "url": "https://www.youtube.com/watch?v=L4cx9xTxW4M",
           "date": "2026-12-23",
-          "views": 1453,
+          "views": 1473,
           "likes": 12,
           "comments": 1
         },
@@ -119,7 +128,7 @@
           "title": "YKWIM? by Yot Club, the main riff, every note on the fretboard 🎸 #shorts",
           "url": "https://www.youtube.com/watch?v=8kTw5ReQgi4",
           "date": "2026-12-21",
-          "views": 1535,
+          "views": 1539,
           "likes": 37,
           "comments": 3
         }
@@ -127,7 +136,7 @@
       "autoTracked": true,
       "needsBrowserCheck": false,
       "trackingNote": "Auto-synced from the public YouTube channel (video list, views, likes, comments). Shares and saves aren't public on YouTube.",
-      "checkedAt": "2026-12-27T04:09:17.232Z",
+      "checkedAt": "2026-12-27T16:19:34.014346Z",
       "channelId": "UCM2fH5v7rDUpHLt-FE_I2Eg"
     },
     {
@@ -137,10 +146,10 @@
       "url": "https://www.patreon.com/c/funguitartabs",
       "status": "live",
       "followers": 1,
-      "posts": 9,
+      "posts": 11,
       "metrics": {
         "views": null,
-        "likes": 1,
+        "likes": 2,
         "comments": 0,
         "shares": null,
         "saves": null
@@ -200,7 +209,7 @@
           "title": "🎸 Song Request Board — Drop Your Next Riff!",
           "url": "https://www.patreon.com/funguitartabs/posts/song-request-179335836",
           "date": "2026-12-25T10:53:42.000+00:00",
-          "likes": 0,
+          "likes": 1,
           "comments": 0
         },
         {
@@ -218,12 +227,28 @@
           "date": "2026-12-25T21:37:02.000+00:00",
           "likes": 0,
           "comments": 0
+        },
+        {
+          "id": "179495821",
+          "title": "So Far So Fake — Pierce the Veil (Full 3D Guitar Tab + Printable 1-Page PDF)",
+          "url": "https://www.patreon.com/funguitartabs/posts/so-far-so-fake-1-179495821",
+          "date": "2026-12-27T05:04:42.000+00:00",
+          "likes": 0,
+          "comments": 0
+        },
+        {
+          "id": "179507984",
+          "title": "My new guitar 🎸",
+          "url": "https://www.patreon.com/funguitartabs/posts/my-new-guitar-179507984",
+          "date": "2026-12-27T09:14:32.000+00:00",
+          "likes": 0,
+          "comments": 0
         }
       ],
       "autoTracked": true,
       "needsBrowserCheck": false,
       "trackingNote": "Auto-synced from Patreon's public page data (members, posts, likes, comments). Views, shares and saves aren't public.",
-      "checkedAt": "2026-12-27T04:09:17.292Z",
+      "checkedAt": "2026-12-27T16:11:04.094Z",
       "paidMembers": 0
     },
     {
@@ -233,16 +258,24 @@
       "url": "https://www.tiktok.com/@fun.guitar.tabs",
       "status": "live",
       "followers": 3,
-      "posts": 6,
+      "posts": 7,
       "metrics": {
-        "views": 1520,
-        "likes": 39,
+        "views": 1829,
+        "likes": 57,
         "comments": 0,
         "shares": 0,
-        "saves": 11
+        "saves": 20
       },
       "topComments": [],
       "recentPosts": [
+        {
+          "title": "So Far So Fake",
+          "views": 300,
+          "likes": 18,
+          "comments": 0,
+          "shares": 0,
+          "saves": 9
+        },
         {
           "id": "7723360287579016461",
           "title": "Carol of the Bells",
@@ -292,7 +325,7 @@
           "title": "How to play \"Freakin Out\" — Dexter and the Moonrocks",
           "url": "https://www.tiktok.com/@fun.guitar.tabs/video/7722286952094960927",
           "date": "2026-12-22",
-          "views": 295,
+          "views": 301,
           "likes": 8,
           "comments": 0,
           "shares": 0,
@@ -303,7 +336,7 @@
           "title": "YKWIM? by Yot Club",
           "url": "https://www.tiktok.com/@fun.guitar.tabs/video/7721986398366027021",
           "date": "2026-12-21",
-          "views": 209,
+          "views": 212,
           "likes": 7,
           "comments": 0,
           "shares": 0,
@@ -312,9 +345,9 @@
       ],
       "autoTracked": false,
       "needsBrowserCheck": false,
-      "trackingNote": "Synced from signed-in TikTok Studio and video pages (6 videos; Carol of the Bells: 275 views; Last Christmas: 277 views; Freakin Out: 295 views; Jingle Bell Rock: 236 views; Do I Wanna Know?: 228 views; YKWIM?: 209 views). Studio's Posts tab said 7, but only these 6 videos were listed.",
-      "checkedAt": "2026-12-27T04:09:17.293Z",
-      "browserCheckedAt": "2026-12-27T04:19:23.194Z"
+      "trackingNote": "Synced from signed-in TikTok Studio and video pages (7 videos listed, including new video So Far So Fake: 300 views, 18 likes, 9 saves). Studio's Posts tab said 8, but only these 7 videos were listed. Profile likes total 57.",
+      "checkedAt": "2026-12-27T16:11:04.099Z",
+      "browserCheckedAt": "2026-12-27T16:19:34.014346Z"
     },
     {
       "id": "instagram",
@@ -448,7 +481,7 @@
       "autoTracked": false,
       "needsBrowserCheck": false,
       "trackingNote": "Synced from signed-in Instagram Insights (7 posts; YKWIM?: 119,296 views; Do I Wanna Know?: 7,089 views; Jingle Bell Rock: 3,336 views; Carol of the Bells: 1,949 views; Freakin Out: 1,613 views; Last Christmas: 1,527 views; mystery Christmas post: 16 views).",
-      "checkedAt": "2026-12-27T04:09:17.295Z",
+      "checkedAt": "2026-12-27T16:11:04.100Z",
       "browserCheckedAt": "2026-12-27T04:19:23.194Z"
     },
     {
@@ -471,7 +504,7 @@
       "autoTracked": true,
       "needsBrowserCheck": false,
       "trackingNote": "Auto-synced from the public Bluesky API. Bluesky doesn't show views or saves publicly.",
-      "checkedAt": "2026-12-27T04:09:17.296Z"
+      "checkedAt": "2026-12-27T16:11:04.102Z"
     },
     {
       "id": "x",
@@ -502,11 +535,11 @@
       "url": "https://www.reddit.com/user/funguitartabs/",
       "status": "live",
       "followers": 0,
-      "posts": 7,
+      "posts": 8,
       "metrics": {
-        "views": 105,
-        "likes": 7,
-        "comments": 5,
+        "views": 120,
+        "likes": 8,
+        "comments": 6,
         "shares": 0,
         "saves": null
       },
@@ -554,9 +587,15 @@
       ],
       "recentPosts": [
         {
+          "title": "So Far So Fake",
+          "views": 9,
+          "likes": 1,
+          "comments": 1
+        },
+        {
           "title": "Carol of the Bells",
           "url": "https://www.reddit.com/user/funguitartabs/comments/1ytkmqj/merry_christmas_3d_guitar_tab_carol_of_the_bells/",
-          "views": 14,
+          "views": 18,
           "likes": 1,
           "comments": 1
         },
@@ -591,23 +630,23 @@
         {
           "title": "Freakin Out",
           "url": "https://www.reddit.com/user/funguitartabs/comments/1yrfmjf/freakin_out_by_dexter_and_the_moonrocks_first_8/",
-          "views": 24,
+          "views": 25,
           "likes": 1,
           "comments": 0
         },
         {
           "title": "YKWIM?",
           "url": "https://www.reddit.com/user/funguitartabs/comments/1yqes1y/ykwim_by_yot_club_the_main_riff_and_bass_walk_3d/",
-          "views": 18,
+          "views": 19,
           "likes": 1,
           "comments": 0
         }
       ],
       "autoTracked": false,
       "needsBrowserCheck": false,
-      "trackingNote": "Synced from signed-in Reddit Insights (7 profile posts; Reddit does not expose saves). All 5 comments are the account's own Patreon notes.",
-      "checkedAt": "2026-12-27T04:09:17.298Z",
-      "browserCheckedAt": "2026-12-27T04:19:23.194Z"
+      "trackingNote": "Synced from signed-in Reddit profile posts (8 profile posts, including new post So Far So Fake with 9 views). Reddit does not expose saves. Comments seen are the account's own replies.",
+      "checkedAt": "2026-12-27T16:11:04.107Z",
+      "browserCheckedAt": "2026-12-27T16:19:34.014346Z"
     },
     {
       "id": "threads",
@@ -616,9 +655,9 @@
       "url": "https://www.threads.com/@funguitartabs",
       "status": "live",
       "followers": 0,
-      "posts": 8,
+      "posts": 9,
       "metrics": {
-        "views": 21,
+        "views": 56,
         "likes": 2,
         "comments": 1,
         "shares": 0,
@@ -636,10 +675,16 @@
       ],
       "recentPosts": [
         {
+          "title": "So Far So Fake by Pierce the Veil",
+          "views": 4,
+          "likes": 0,
+          "comments": 0
+        },
+        {
           "id": "DhcBEhqDr7N",
           "title": "Show me your new guitars! Here's mine! Merry Guitar Playinggg",
           "url": "https://www.threads.com/@funguitartabs/post/DhcBEhqDr7N",
-          "views": 11,
+          "views": 42,
           "likes": 0,
           "comments": 0
         },
@@ -702,9 +747,9 @@
       ],
       "autoTracked": true,
       "needsBrowserCheck": false,
-      "trackingNote": "Synced from signed-in Threads Insights (8 posts, including new post \"Show me your new guitars! Here's mine! Merry Guitar Playinggg\" with 11 views). Only Freakin Out showed raw likes (2) and 1 reply; other posts showed no like counts. Saves aren't shown in Threads Insights.",
-      "checkedAt": "2026-12-27T04:09:17.299Z",
-      "browserCheckedAt": "2026-12-27T04:19:23.194Z"
+      "trackingNote": "Synced from signed-in Threads Insights and post pages (9 posts, including new post \"So Far So Fake by Pierce the Veil\" with 4 views). \"Show me your new guitars!\" is at 42 views. Only Freakin Out has likes (2) and 1 reply. Reposts, shares and saves were not shown.",
+      "checkedAt": "2026-12-27T16:11:04.108Z",
+      "browserCheckedAt": "2026-12-27T16:19:34.014346Z"
     },
     {
       "id": "facebook",
@@ -794,7 +839,7 @@
       "autoTracked": false,
       "needsBrowserCheck": false,
       "trackingNote": "Synced from signed-in Meta Business Suite Content (6 content posts live: Freakin Out Reel 207 views, Mystery Christmas photo 545 views, Carol of the Bells Reel 298 views, Do I Wanna Know? Reel 281 views, Last Christmas Reel 168 views, Jingle Bell Rock Reel 66 views; 1 Reel still scheduled: YKWIM? Dec 27). Profile and cover photo updates are not counted.",
-      "checkedAt": "2026-12-27T04:09:17.300Z",
+      "checkedAt": "2026-12-27T16:11:04.111Z",
       "browserCheckedAt": "2026-12-27T04:19:23.194Z"
     }
   ]
