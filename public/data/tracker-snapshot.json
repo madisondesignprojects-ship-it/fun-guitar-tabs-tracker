@@ -1,14 +1,14 @@
 {
   "version": 2,
-  "lastCheckedAt": "2026-12-28T04:19:08.165Z",
+  "lastCheckedAt": "2026-12-28T16:25:39.341Z",
   "liveCount": 8,
   "totals": {
-    "views": 163473,
-    "likes": 9278,
-    "comments": 53,
-    "shares": 1974,
-    "saves": 7133,
-    "followers": 160
+    "views": 168710,
+    "likes": 9585,
+    "comments": 55,
+    "shares": 2044,
+    "saves": 7295,
+    "followers": 170
   },
   "apps": [
     {
@@ -20,8 +20,8 @@
       "followers": 4,
       "posts": 9,
       "metrics": {
-        "views": 9929,
-        "likes": 124,
+        "views": 11023,
+        "likes": 130,
         "comments": 11,
         "shares": null,
         "saves": null
@@ -31,7 +31,7 @@
           "author": "@MiguResearchInstitute",
           "text": "Nice",
           "likes": 1,
-          "date": "2026-12-22T00:00:00.000Z",
+          "date": "2026-12-23T00:00:00.000Z",
           "postTitle": "YKWIM? by Yot Club, the main riff, every note on the fretboard 🎸 #shorts",
           "url": "https://www.youtube.com/watch?v=8kTw5ReQgi4"
         },
@@ -39,17 +39,9 @@
           "author": "@squibman",
           "text": "Thanks! Doing our best.",
           "likes": 1,
-          "date": "2026-12-22T00:00:00.000Z",
+          "date": "2026-12-23T00:00:00.000Z",
           "postTitle": "YKWIM? by Yot Club, the main riff, every note on the fretboard 🎸 #shorts",
           "url": "https://www.youtube.com/watch?v=8kTw5ReQgi4"
-        },
-        {
-          "author": "@greenfreeman_switided",
-          "text": "Wheres the AI tag?",
-          "likes": 0,
-          "date": "2026-12-24T00:00:00.000Z",
-          "postTitle": "Freakin Out - Dexter and the Moonrocks (3D Guitar Tab) #shorts #guitartabs",
-          "url": "https://www.youtube.com/watch?v=L4cx9xTxW4M"
         },
         {
           "author": "@funguitartabs",
@@ -66,6 +58,14 @@
           "date": "2026-12-27T19:00:00.000Z",
           "postTitle": "Sweden - C418 (Minecraft) Easy 3D Guitar Tab #shorts",
           "url": "https://www.youtube.com/watch?v=145WeLsY4e0"
+        },
+        {
+          "author": "@funguitartabs",
+          "text": "Printable 1-page PDF tab for So Far So Fake (Pierce the Veil) + full tabs & song requests on Patreon: https://www.patreon.com/c/funguitartabs — thank you for supporting our dream of teaching guitar full-time! What riff should we tab next?",
+          "likes": 0,
+          "date": "2026-12-28T00:00:00.000Z",
+          "postTitle": "So Far So Fake - Pierce the Veil Easy 3D Guitar Tab (Drop D) #shorts",
+          "url": "https://www.youtube.com/watch?v=fSZgHqAiBLw"
         }
       ],
       "recentPosts": [
@@ -74,8 +74,8 @@
           "title": "Wish You Were Here - Pink Floyd Intro Solo | 3D Guitar Tab (Standard Tuning) #shorts",
           "url": "https://www.youtube.com/watch?v=C-_hz-nWI4s",
           "date": "2026-12-28",
-          "views": 323,
-          "likes": 3,
+          "views": 1033,
+          "likes": 8,
           "comments": 1
         },
         {
@@ -83,8 +83,8 @@
           "title": "Sweden - C418 (Minecraft) Easy 3D Guitar Tab #shorts",
           "url": "https://www.youtube.com/watch?v=145WeLsY4e0",
           "date": "2026-12-27",
-          "views": 441,
-          "likes": 6,
+          "views": 675,
+          "likes": 7,
           "comments": 1
         },
         {
@@ -92,7 +92,7 @@
           "title": "So Far So Fake - Pierce the Veil Easy 3D Guitar Tab (Drop D) #shorts",
           "url": "https://www.youtube.com/watch?v=fSZgHqAiBLw",
           "date": "2026-12-27",
-          "views": 917,
+          "views": 1014,
           "likes": 4,
           "comments": 1
         },
@@ -101,7 +101,7 @@
           "title": "Carol of the Bells (Rock Guitar) — Easy 3D Guitar Tab 🎄⚡ #shorts",
           "url": "https://www.youtube.com/watch?v=0QdydlCK0YU",
           "date": "2026-12-25",
-          "views": 1353,
+          "views": 1365,
           "likes": 19,
           "comments": 1
         },
@@ -110,7 +110,7 @@
           "title": "Last Christmas (Wham!) — 3D Animated Guitar Tabs! 🎄🎸 #shorts #guitar",
           "url": "https://www.youtube.com/watch?v=9Vsv4tRbfAc",
           "date": "2026-12-25",
-          "views": 1222,
+          "views": 1235,
           "likes": 12,
           "comments": 1
         },
@@ -119,7 +119,7 @@
           "title": "Jingle Bell Rock — Bobby Helms (3D Guitar Tab) #guitar #christmas #guitartabs",
           "url": "https://www.youtube.com/watch?v=QEcKab0xWLw",
           "date": "2026-12-24",
-          "views": 1341,
+          "views": 1349,
           "likes": 14,
           "comments": 1
         },
@@ -128,7 +128,7 @@
           "title": "Do I Wanna Know? — Arctic Monkeys (3D Guitar Tab) #guitar #arcticmonkeys #guitartabs",
           "url": "https://www.youtube.com/watch?v=zaD95GVWTPg",
           "date": "2026-12-23",
-          "views": 1297,
+          "views": 1299,
           "likes": 16,
           "comments": 1
         },
@@ -137,7 +137,7 @@
           "title": "Freakin Out - Dexter and the Moonrocks (3D Guitar Tab) #shorts #guitartabs",
           "url": "https://www.youtube.com/watch?v=L4cx9xTxW4M",
           "date": "2026-12-23",
-          "views": 1479,
+          "views": 1483,
           "likes": 12,
           "comments": 1
         },
@@ -146,15 +146,15 @@
           "title": "YKWIM? by Yot Club, the main riff, every note on the fretboard 🎸 #shorts",
           "url": "https://www.youtube.com/watch?v=8kTw5ReQgi4",
           "date": "2026-12-21",
-          "views": 1556,
+          "views": 1570,
           "likes": 38,
           "comments": 3
         }
       ],
       "autoTracked": true,
       "needsBrowserCheck": false,
-      "trackingNote": "Auto-synced from the public YouTube channel (video list, views, likes, comments). Shares and saves aren't public on YouTube. This run rechecked all 9 public videos after the first sync dropped So Far So Fake and Last Christmas.",
-      "checkedAt": "2026-12-28T04:19:08.165Z",
+      "trackingNote": "Auto-synced from the public YouTube channel (video list, views, likes, comments). Shares and saves aren't public on YouTube.",
+      "checkedAt": "2026-12-28T16:16:36.833Z",
       "channelId": "UCM2fH5v7rDUpHLt-FE_I2Eg"
     },
     {
@@ -282,7 +282,7 @@
       "autoTracked": true,
       "needsBrowserCheck": false,
       "trackingNote": "Auto-synced from Patreon's public page data (members, posts, likes, comments). Views, shares and saves aren't public.",
-      "checkedAt": "2026-12-28T04:06:27.613Z",
+      "checkedAt": "2026-12-28T16:16:36.910Z",
       "paidMembers": 0
     },
     {
@@ -291,45 +291,54 @@
       "handle": "@fun.guitar.tabs",
       "url": "https://www.tiktok.com/@fun.guitar.tabs",
       "status": "live",
-      "followers": 3,
+      "followers": 4,
       "posts": 8,
       "metrics": {
-        "views": 2152,
-        "likes": 68,
-        "comments": 0,
+        "views": 2343,
+        "likes": 87,
+        "comments": 1,
         "shares": 1,
-        "saves": 26
+        "saves": 36
       },
-      "topComments": [],
+      "topComments": [
+        {
+          "author": "folihord",
+          "text": "имба, го uroboros",
+          "likes": 0,
+          "date": null,
+          "postTitle": "Sweden - C418 (Minecraft)",
+          "url": "https://www.tiktok.com/@fun.guitar.tabs/video/7724063180514692365"
+        }
+      ],
       "recentPosts": [
         {
           "id": "7724063180514692365",
           "title": "Sweden - C418 (Minecraft)",
           "url": "https://www.tiktok.com/@fun.guitar.tabs/video/7724063180514692365",
           "date": "2026-12-27",
-          "views": 130,
-          "likes": 0,
-          "comments": 0,
+          "views": 248,
+          "likes": 13,
+          "comments": 1,
           "shares": 1,
-          "saves": 0
+          "saves": 8
         },
         {
           "id": "7723937478725389581",
           "title": "So Far So Fake - Pierce the Veil",
           "url": "https://www.tiktok.com/@fun.guitar.tabs/video/7723937478725389581",
           "date": "2026-12-27",
-          "views": 461,
-          "likes": 29,
+          "views": 518,
+          "likes": 35,
           "comments": 0,
           "shares": 0,
-          "saves": 15
+          "saves": 17
         },
         {
           "id": "7723360287579016461",
           "title": "Carol of the Bells",
           "url": "https://www.tiktok.com/@fun.guitar.tabs/video/7723360287579016461",
           "date": "2026-12-25",
-          "views": 278,
+          "views": 281,
           "likes": 7,
           "comments": 0,
           "shares": 0,
@@ -340,7 +349,7 @@
           "title": "Last Christmas — Wham!",
           "url": "https://www.tiktok.com/@fun.guitar.tabs/video/7723358073812684046",
           "date": "2026-12-25",
-          "views": 279,
+          "views": 280,
           "likes": 7,
           "comments": 0,
           "shares": 0,
@@ -351,7 +360,7 @@
           "title": "Jingle Bell Rock — Bobby Helms",
           "url": "https://www.tiktok.com/@fun.guitar.tabs/video/7722678310353800479",
           "date": "2026-12-23",
-          "views": 237,
+          "views": 238,
           "likes": 7,
           "comments": 0,
           "shares": 0,
@@ -362,7 +371,7 @@
           "title": "Do I Wanna Know? — Arctic Monkeys",
           "url": "https://www.tiktok.com/@fun.guitar.tabs/video/7722629462730247437",
           "date": "2026-12-23",
-          "views": 232,
+          "views": 236,
           "likes": 3,
           "comments": 0,
           "shares": 0,
@@ -373,7 +382,7 @@
           "title": "How to play \"Freakin Out\" — Dexter and the Moonrocks",
           "url": "https://www.tiktok.com/@fun.guitar.tabs/video/7722286952094960927",
           "date": "2026-12-22",
-          "views": 321,
+          "views": 327,
           "likes": 8,
           "comments": 0,
           "shares": 0,
@@ -384,7 +393,7 @@
           "title": "YKWIM? by Yot Club",
           "url": "https://www.tiktok.com/@fun.guitar.tabs/video/7721986398366027021",
           "date": "2026-12-21",
-          "views": 214,
+          "views": 215,
           "likes": 7,
           "comments": 0,
           "shares": 0,
@@ -393,9 +402,9 @@
       ],
       "autoTracked": false,
       "needsBrowserCheck": false,
-      "trackingNote": "Synced from signed-in TikTok Studio and video pages (8 videos listed, including new video Sweden: 130 views, 0 likes, 1 share). Studio's Posts tab said 9, but only these 8 videos were listed. Profile likes total 68.",
-      "checkedAt": "2026-12-28T04:19:08.165Z",
-      "browserCheckedAt": "2026-12-28T04:19:08.165Z"
+      "trackingNote": "Synced from signed-in TikTok Studio and video pages (8 videos listed; Studio's Posts tab said 9, but only these 8 videos were listed, and Drafts was 0). Sweden is at 248 views, 13 likes, 1 comment. Profile likes total 87. Followers 4.",
+      "checkedAt": "2026-12-28T16:25:39.341Z",
+      "browserCheckedAt": "2026-12-28T16:25:39.341Z"
     },
     {
       "id": "instagram",
@@ -403,20 +412,20 @@
       "handle": "@funguitartabs",
       "url": "https://www.instagram.com/funguitartabs/",
       "status": "live",
-      "followers": 149,
+      "followers": 158,
       "posts": 10,
       "metrics": {
-        "views": 148972,
-        "likes": 9065,
-        "comments": 32,
-        "shares": 1973,
-        "saves": 7103
+        "views": 152872,
+        "likes": 9347,
+        "comments": 33,
+        "shares": 2043,
+        "saves": 7255
       },
       "topComments": [
         {
           "author": "@guitar_addicted94",
           "text": "Hypergamy",
-          "likes": 249,
+          "likes": 254,
           "date": null,
           "postTitle": "YKWIM? (Yot Club)",
           "url": "https://www.instagram.com/funguitartabs/reel/DhOKqQhTGFJ/"
@@ -424,7 +433,7 @@
         {
           "author": "@dobbywanked",
           "text": "Tf is wrong with the head 😭",
-          "likes": 39,
+          "likes": 41,
           "date": null,
           "postTitle": "YKWIM? (Yot Club)",
           "url": "https://www.instagram.com/funguitartabs/reel/DhOKqQhTGFJ/"
@@ -459,18 +468,18 @@
           "id": "DheSGJtzQyD",
           "title": "Wish You Were Here — Pink Floyd",
           "url": "https://www.instagram.com/funguitartabs/reel/DheSGJtzQyD/",
-          "views": 1136,
-          "likes": 31,
-          "comments": 2,
-          "shares": 0,
-          "saves": 11
+          "views": 1310,
+          "likes": 38,
+          "comments": 3,
+          "shares": 1,
+          "saves": 12
         },
         {
           "id": "Dhdoktjz34u",
           "title": "Sweden — C418 (Minecraft)",
           "url": "https://www.instagram.com/funguitartabs/reel/Dhdoktjz34u/",
-          "views": 1157,
-          "likes": 19,
+          "views": 1175,
+          "likes": 21,
           "comments": 1,
           "shares": 2,
           "saves": 15
@@ -479,8 +488,8 @@
           "id": "DhcItsTTHJ9",
           "title": "So Far So Fake — Pierce the Veil",
           "url": "https://www.instagram.com/funguitartabs/reel/DhcItsTTHJ9/",
-          "views": 1369,
-          "likes": 20,
+          "views": 1381,
+          "likes": 22,
           "comments": 1,
           "shares": 1,
           "saves": 10
@@ -489,8 +498,8 @@
           "id": "DhYwqwpza6w",
           "title": "Merry Christmas! Mystery Song #1: Carol of the Bells (Rock Guitar)",
           "url": "https://www.instagram.com/funguitartabs/reel/DhYwqwpza6w/",
-          "views": 1969,
-          "likes": 75,
+          "views": 1973,
+          "likes": 76,
           "comments": 1,
           "shares": 11,
           "saves": 39
@@ -499,8 +508,8 @@
           "id": "DhYvtQMzGfK",
           "title": "Merry Christmas! Mystery Song #2: Last Christmas by Wham!",
           "url": "https://www.instagram.com/funguitartabs/reel/DhYvtQMzGfK/",
-          "views": 1550,
-          "likes": 29,
+          "views": 1557,
+          "likes": 30,
           "comments": 1,
           "shares": 3,
           "saves": 20
@@ -509,7 +518,7 @@
           "id": "DhUTJECTeSy",
           "title": "2 mystery Christmas songs are dropping on Christmas Day…",
           "url": "https://www.instagram.com/funguitartabs/p/DhUTJECTeSy/",
-          "views": 17,
+          "views": 19,
           "likes": 1,
           "comments": 0,
           "shares": 0,
@@ -519,8 +528,8 @@
           "id": "DhUCiIizXRw",
           "title": "Jingle Bell Rock – Bobby Helms",
           "url": "https://www.instagram.com/funguitartabs/reel/DhUCiIizXRw/",
-          "views": 3355,
-          "likes": 105,
+          "views": 3357,
+          "likes": 106,
           "comments": 2,
           "shares": 8,
           "saves": 48
@@ -529,38 +538,38 @@
           "id": "DhTtjT1T34G",
           "title": "Do I Wanna Know? – Arctic Monkeys",
           "url": "https://www.instagram.com/funguitartabs/reel/DhTtjT1T34G/",
-          "views": 7254,
-          "likes": 561,
+          "views": 7338,
+          "likes": 566,
           "comments": 4,
-          "shares": 64,
-          "saves": 336
+          "shares": 66,
+          "saves": 339
         },
         {
           "id": "DhRicYhTxzf",
           "title": "Freakin Out (Dexter and the Moonrocks)",
           "url": "https://www.instagram.com/funguitartabs/reel/DhRicYhTxzf/",
-          "views": 1640,
-          "likes": 60,
+          "views": 1649,
+          "likes": 61,
           "comments": 0,
           "shares": 8,
-          "saves": 21
+          "saves": 20
         },
         {
           "id": "DhOKqQhTGFJ",
           "title": "YKWIM? (Yot Club)",
           "url": "https://www.instagram.com/funguitartabs/reel/DhOKqQhTGFJ/",
-          "views": 129525,
-          "likes": 8164,
+          "views": 133113,
+          "likes": 8426,
           "comments": 20,
-          "shares": 1876,
-          "saves": 6603
+          "shares": 1943,
+          "saves": 6752
         }
       ],
-      "autoTracked": false,
+      "autoTracked": true,
       "needsBrowserCheck": false,
-      "trackingNote": "Synced from signed-in Instagram Insights (10 posts; YKWIM?: 129,525 views; Do I Wanna Know?: 7,254 views; Jingle Bell Rock: 3,355 views; Carol of the Bells: 1,969 views; Freakin Out: 1,640 views; Last Christmas: 1,550 views; So Far So Fake: 1,369 views; Sweden: 1,157 views; Wish You Were Here: 1,136 views; mystery Christmas post: 17 views). Totals are the sum of per-post Insights. Fifth top comment is tied at 6 likes with the account reply \"Actually, Headpergamy!\"",
-      "checkedAt": "2026-12-28T04:19:08.165Z",
-      "browserCheckedAt": "2026-12-28T04:19:08.165Z"
+      "trackingNote": "Synced from signed-in Instagram Insights (10 posts; YKWIM?: 133,113 views; Do I Wanna Know?: 7,338 views; Jingle Bell Rock: 3,357 views; Carol of the Bells: 1,973 views; Freakin Out: 1,649 views; Last Christmas: 1,557 views; So Far So Fake: 1,381 views; Wish You Were Here: 1,310 views; Sweden: 1,175 views; mystery Christmas post: 19 views). Totals are the sum of per-post Insights. Followers 158. Fifth top comment is tied at 6 likes with the account reply \"Actually, Headpergamy!\"",
+      "checkedAt": "2026-12-28T16:25:39.341Z",
+      "browserCheckedAt": "2026-12-28T16:25:39.341Z"
     },
     {
       "id": "bluesky",
@@ -582,7 +591,7 @@
       "autoTracked": true,
       "needsBrowserCheck": false,
       "trackingNote": "Auto-synced from the public Bluesky API. Bluesky doesn't show views or saves publicly.",
-      "checkedAt": "2026-12-28T04:06:27.619Z"
+      "checkedAt": "2026-12-28T16:16:36.915Z"
     },
     {
       "id": "x",
@@ -615,7 +624,7 @@
       "followers": 0,
       "posts": 10,
       "metrics": {
-        "views": 140,
+        "views": 146,
         "likes": 10,
         "comments": 8,
         "shares": 0,
@@ -667,7 +676,7 @@
         {
           "title": "Wish You Were Here",
           "url": "https://www.reddit.com/r/u_funguitartabs/comments/1yv8ii5/3d_guitar_tab_wish_you_were_here_pink_floyd_intro/",
-          "views": 3,
+          "views": 6,
           "likes": 1,
           "comments": 1
         },
@@ -695,14 +704,14 @@
         {
           "title": "Last Christmas",
           "url": "https://www.reddit.com/user/funguitartabs/comments/1ytkm51/merry_christmas_3d_guitar_tab_last_christmas_wham/",
-          "views": 8,
+          "views": 9,
           "likes": 1,
           "comments": 1
         },
         {
           "title": "2 Mystery Christmas Songs Dropping on Christmas Day",
           "url": "https://www.reddit.com/user/funguitartabs/comments/1yscfcr/2_mystery_christmas_songs_dropping_on_christmas/",
-          "views": 21,
+          "views": 22,
           "likes": 1,
           "comments": 1
         },
@@ -730,16 +739,16 @@
         {
           "title": "YKWIM?",
           "url": "https://www.reddit.com/user/funguitartabs/comments/1yqes1y/ykwim_by_yot_club_the_main_riff_and_bass_walk_3d/",
-          "views": 19,
+          "views": 20,
           "likes": 1,
           "comments": 0
         }
       ],
       "autoTracked": false,
       "needsBrowserCheck": false,
-      "trackingNote": "Synced from signed-in Reddit profile posts (10 profile posts, including new posts Wish You Were Here with 3 views and Sweden with 7 views). Reddit does not expose saves. All 8 comments seen are the account's own replies, each with 1 point.",
-      "checkedAt": "2026-12-28T04:19:08.165Z",
-      "browserCheckedAt": "2026-12-28T04:19:08.165Z"
+      "trackingNote": "Synced from signed-in Reddit profile posts (10 profile posts). Reddit does not expose saves. All 8 comments seen are the account's own replies, each with 1 point.",
+      "checkedAt": "2026-12-28T16:25:39.341Z",
+      "browserCheckedAt": "2026-12-28T16:25:39.341Z"
     },
     {
       "id": "threads",
@@ -750,7 +759,7 @@
       "followers": 0,
       "posts": 11,
       "metrics": {
-        "views": 75,
+        "views": 76,
         "likes": 5,
         "comments": 1,
         "shares": 0,
@@ -771,7 +780,7 @@
           "id": "DheTqDbDJjU",
           "title": "Wish You Were Here intro solo by Pink Floyd",
           "url": "https://www.threads.com/@funguitartabs/post/DheTqDbDJjU",
-          "views": 4,
+          "views": 5,
           "likes": 0,
           "comments": 0
         },
@@ -858,9 +867,9 @@
       ],
       "autoTracked": true,
       "needsBrowserCheck": false,
-      "trackingNote": "Synced from signed-in Threads Insights and post pages (11 posts, including new posts Wish You Were Here and Sweden, 4 views each). \"Show me your new guitars!\" is at 48 views and 3 likes. Freakin Out has 2 likes and 1 reply. Views are the sum of per-post views; posts showing no view count were counted as 0. Saves were not shown.",
-      "checkedAt": "2026-12-28T04:19:08.165Z",
-      "browserCheckedAt": "2026-12-28T04:19:08.165Z"
+      "trackingNote": "Synced from signed-in Threads Insights and post pages (11 posts). Wish You Were Here is at 5 views. \"Show me your new guitars!\" is at 48 views and 3 likes. Freakin Out has 2 likes and 1 reply. Views are the sum of per-post views; posts showing no view count were counted as 0. Saves were not shown.",
+      "checkedAt": "2026-12-28T16:25:39.341Z",
+      "browserCheckedAt": "2026-12-28T16:25:39.341Z"
     },
     {
       "id": "facebook",
@@ -871,7 +880,7 @@
       "followers": 3,
       "posts": 10,
       "metrics": {
-        "views": 2205,
+        "views": 2250,
         "likes": 4,
         "comments": 1,
         "shares": 0,
@@ -893,7 +902,7 @@
           "title": "Wish You Were Here — Pink Floyd Reel",
           "url": "https://www.facebook.com/reel/1795000565555307",
           "date": "2026-12-27",
-          "views": 57,
+          "views": 83,
           "likes": 0,
           "comments": 0,
           "shares": 0,
@@ -915,7 +924,7 @@
           "title": "YKWIM? — Yot Club Reel",
           "url": "https://www.facebook.com/reel/1764193758381446",
           "date": "2026-12-27",
-          "views": 168,
+          "views": 178,
           "likes": 0,
           "comments": 0,
           "shares": 0,
@@ -926,7 +935,7 @@
           "title": "So Far So Fake — Pierce the Veil Reel",
           "url": "https://www.facebook.com/reel/1067462623070878",
           "date": "2026-12-26",
-          "views": 202,
+          "views": 203,
           "likes": 0,
           "comments": 0,
           "shares": 0,
@@ -948,7 +957,7 @@
           "title": "Mystery Song #1: Carol of the Bells Reel",
           "url": "https://www.facebook.com/reel/2091451551398430",
           "date": "2026-12-25",
-          "views": 307,
+          "views": 313,
           "likes": 3,
           "comments": 0,
           "shares": 0,
@@ -959,7 +968,7 @@
           "title": "Mystery Song #2: Last Christmas by Wham! Reel",
           "url": "https://www.facebook.com/reel/2353826435394726",
           "date": "2026-12-25",
-          "views": 168,
+          "views": 169,
           "likes": 1,
           "comments": 0,
           "shares": 0,
@@ -991,7 +1000,7 @@
           "title": "2 mystery Christmas songs are dropping on Christmas Day…",
           "url": "https://www.facebook.com/funguitartabs/posts/pfbid0xjXoZ5cxaazovYoNvuZ2LoaLQc2LZWerRcu19KqVnwHYirEwTJ1WXnbAnih6Tv8rl",
           "date": "2026-12-23",
-          "views": 545,
+          "views": 546,
           "likes": 0,
           "comments": 1,
           "shares": 0,
@@ -1000,9 +1009,9 @@
       ],
       "autoTracked": false,
       "needsBrowserCheck": false,
-      "trackingNote": "Synced from signed-in Meta Business Suite Content (10 content posts live: Wish You Were Here Reel 57 views, Sweden Reel 198 views, YKWIM? Reel 168 views, So Far So Fake Reel 202 views, Freakin Out Reel 212 views, Carol of the Bells Reel 307 views, Last Christmas Reel 168 views, Do I Wanna Know? Reel 281 views, Jingle Bell Rock Reel 67 views, Mystery Christmas photo 545 views). Nothing is scheduled. Profile and cover photo updates are not counted.",
-      "checkedAt": "2026-12-28T04:19:08.165Z",
-      "browserCheckedAt": "2026-12-28T04:19:08.165Z"
+      "trackingNote": "Synced from signed-in Meta Business Suite Content (10 content posts live: Wish You Were Here Reel 83 views, Sweden Reel 198 views, YKWIM? Reel 178 views, So Far So Fake Reel 203 views, Freakin Out Reel 212 views, Carol of the Bells Reel 313 views, Last Christmas Reel 169 views, Do I Wanna Know? Reel 281 views, Jingle Bell Rock Reel 67 views, Mystery Christmas photo 546 views). Nothing is scheduled. Profile and cover photo updates are not counted.",
+      "checkedAt": "2026-12-28T16:25:39.341Z",
+      "browserCheckedAt": "2026-12-28T16:25:39.341Z"
     }
   ]
 }
