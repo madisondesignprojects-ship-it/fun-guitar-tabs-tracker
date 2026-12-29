@@ -292,3 +292,20 @@ input:focus, select:focus, textarea:focus { border-color: var(--blue); box-shado
 .dash > *, .apps, .app-grid > *, .comments-panel, .panel { min-width: 0; }
 .filter-pills, .jump { max-width: 100%; min-width: 0; }
 .comment-text, .comment-post { overflow-wrap: anywhere; word-break: break-word; }
+
+/* live refresh + full live sync */
+.head-actions { display: flex; gap: 8px; flex-wrap: wrap; justify-content: flex-end; }
+.head-right .head-actions .btn { min-width: 0; }
+.head-actions .btn { padding: 0 12px; white-space: nowrap; }
+.live-apps { color: var(--muted); }
+.spinner.dark { border-color: rgba(15,23,42,.2); border-top-color: #334155; }
+.sync-banner { display: flex; align-items: flex-start; justify-content: space-between; gap: 8px; }
+.sync-banner.info { background: #eff6ff; border-color: #bfdbfe; color: #1e40af; }
+.sync-banner.ok { background: #f0fdf4; border-color: #bbf7d0; color: #166534; }
+.sync-banner.warn { background: #fffbeb; border-color: #fde68a; color: #92400e; }
+.sync-banner .icon-btn { flex: none; }
+@media (max-width: 480px) {
+  .head-right { flex-wrap: wrap; }
+  .head-actions { width: 100%; }
+  .head-actions .btn { flex: 1 1 0; }
+}

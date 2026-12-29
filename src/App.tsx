@@ -1,4 +1,4 @@
-import { useCallback, useEffect, useMemo, useState } from "react";
+import { useCallback, useEffect, useMemo, useRef, useState } from "react";
 import Planner from "./Planner";
 import { AppIcon, APP_NAME } from "./icons";
 
@@ -60,6 +60,69 @@ function effective(a: SnapApp, o?: Override): EffApp {
   return { ...a, eff, effFollowers, manualFields, manualAt: manualFields.length ? o!.updatedAt : null };
 }
 
+interface LiveApp {
+  id: string;
+  followers?: number | null; posts?: number | null; paidMembers?: number | null; karma?: number | null;
+  metrics?: Partial<Record<MetricKey, number | null>>;
+  recentPosts?: RecentPost[];
+  checkedAt?: string;
+}
+interface LiveResp { ok: boolean; fetchedAt?: string; livePlatforms?: string[]; apps?: LiveApp[] }
+
+const isNum = (v: unknown): v is number => typeof v === "number" && Number.isFinite(v);
+
+/** Merge live posts into saved ones, keeping saved per-post fields the live check didn't return. */
+function mergePosts(prev: RecentPost[], live: RecentPost[]): RecentPost[] {
+  const prevList = prev || [];
+  return live.map((p) => {
+    const old = prevList.find((x) => (p.id && x.id === p.id) || (p.url && x.url === p.url));
+    if (!old) return { ...p, date: p.date ?? null };
+    const merged: Record<string, unknown> = { ...old };
+    for (const [k, v] of Object.entries(p)) if (v !== null && v !== undefined) merged[k] = v;
+    return merged as unknown as RecentPost;
+  });
+}
+
+/** Overlay genuinely fetched live values onto the saved snapshot and recompute totals. */
+function mergeLive(snap: Snap, live: LiveResp | null): { snap: Snap; platforms: string[] } {
+  if (!live || !live.ok || !Array.isArray(live.apps)) return { snap, platforms: [] };
+  const allowed = new Set(live.livePlatforms || live.apps.map((a) => a.id));
+  const mergedIds: string[] = [];
+  const apps = snap.apps.map((a) => {
+    const l = live.apps!.find((x) => x.id === a.id);
+    if (!l || !allowed.has(a.id)) return a;
+    const next: SnapApp = { ...a, metrics: { ...a.metrics } };
+    let touched = false;
+    if (isNum(l.followers)) { next.followers = l.followers; touched = true; }
+    if (isNum(l.posts)) { next.posts = l.posts; touched = true; }
+    if (isNum(l.paidMembers)) next.paidMembers = l.paidMembers;
+    if (isNum(l.karma)) next.karma = l.karma;
+    if (l.metrics) for (const k of METRIC_KEYS) if (isNum(l.metrics[k])) { next.metrics[k] = l.metrics[k]!; touched = true; }
+    if (Array.isArray(l.recentPosts) && (l.recentPosts.length > 0 || l.posts === 0)) { next.recentPosts = mergePosts(a.recentPosts, l.recentPosts); touched = true; }
+    if (touched && l.checkedAt) next.checkedAt = l.checkedAt;
+    if (touched) mergedIds.push(a.id);
+    return next;
+  });
+  const totals: Record<string, number> = { views: 0, likes: 0, comments: 0, shares: 0, saves: 0, followers: 0 };
+  for (const a of apps) {
+    for (const k of METRIC_KEYS) totals[k] += a.metrics?.[k] || 0;
+    totals.followers += a.followers || 0;
+  }
+  return { snap: { ...snap, apps, totals }, platforms: mergedIds };
+}
+
+async function fetchSnapshot(): Promise<Snap> {
+  const r = await fetch("/data/tracker-snapshot.json?t=" + Date.now(), { cache: "no-store" });
+  if (!r.ok) throw new Error("HTTP " + r.status);
+  const j = (await r.json()) as Snap;
+  if (!j || !Array.isArray(j.apps)) throw new Error("bad snapshot");
+  return j;
+}
+
+const FULL_SYNC_POLL_MS = 15000;
+const FULL_SYNC_MAX_MS = 3.5 * 60 * 1000;
+const PLATFORM_NAMES: Record<string, string> = { youtube: "YouTube", bluesky: "Bluesky", patreon: "Patreon", reddit: "Reddit" };
+
 export default function App() {
   const [snap, setSnap] = useState<Snap | null>(null);
   const [err, setErr] = useState<string | null>(null);
@@ -70,22 +133,105 @@ export default function App() {
   const [appFilter, setAppFilter] = useState<string>("all");
   const [sort, setSort] = useState<"likes" | "recent" | "app">("likes");
 
+  const [snapshotAt, setSnapshotAt] = useState<string | null>(null);
+  const [liveAt, setLiveAt] = useState<string | null>(null);
+  const [livePlatforms, setLivePlatforms] = useState<string[]>([]);
+  const [liveFailed, setLiveFailed] = useState(false);
+  const [syncBusy, setSyncBusy] = useState(false);
+  const [syncMsg, setSyncMsg] = useState<{ text: string; kind: "info" | "ok" | "warn" } | null>(null);
+  const pollTimer = useRef<number | null>(null);
+  const loadSeq = useRef(0);
+
+  const stopPolling = useCallback(() => {
+    if (pollTimer.current != null) { window.clearInterval(pollTimer.current); pollTimer.current = null; }
+  }, []);
+  useEffect(() => stopPolling, [stopPolling]);
+
   const load = useCallback(async () => {
+    const seq = ++loadSeq.current;
     setLoading(true);
     try {
-      const r = await fetch("/data/tracker-snapshot.json?t=" + Date.now(), { cache: "no-store" });
-      if (!r.ok) throw new Error("HTTP " + r.status);
-      const j = (await r.json()) as Snap;
-      if (!j || !Array.isArray(j.apps)) throw new Error("bad snapshot");
-      setSnap(j);
+      const base = await fetchSnapshot();
+      if (seq !== loadSeq.current) return;
+      setSnapshotAt(base.lastCheckedAt);
+      setSnap(base);
       setErr(null);
+      // Live public check (YouTube, Bluesky, Patreon, Reddit) straight from the server.
+      try {
+        const lr = await fetch("/api/refresh?t=" + Date.now(), { cache: "no-store" });
+        if (!lr.ok) throw new Error("HTTP " + lr.status);
+        const live = (await lr.json()) as LiveResp;
+        if (seq !== loadSeq.current) return;
+        const merged = mergeLive(base, live);
+        setSnap(merged.snap);
+        setLivePlatforms(merged.platforms);
+        setLiveAt(merged.platforms.length ? live.fetchedAt || new Date().toISOString() : null);
+        setLiveFailed(merged.platforms.length === 0);
+      } catch {
+        if (seq !== loadSeq.current) return;
+        setLiveFailed(true);
+        setLivePlatforms([]);
+      }
     } catch {
-      setErr("Couldn't load the latest tracking data. Try Refresh again.");
+      if (seq === loadSeq.current) setErr("Couldn't load the latest tracking data. Try Refresh again.");
     } finally {
-      setLoading(false);
+      if (seq === loadSeq.current) setLoading(false);
     }
   }, []);
   useEffect(() => { load(); }, [load]);
+
+  const startPolling = useCallback((baseline: string | null) => {
+    stopPolling();
+    const startedAt = Date.now();
+    const baseMs = baseline ? new Date(baseline).getTime() : 0;
+    pollTimer.current = window.setInterval(async () => {
+      if (Date.now() - startedAt > FULL_SYNC_MAX_MS) {
+        stopPolling();
+        setSyncBusy(false);
+        setSyncMsg({ text: "Full live sync is taking longer than usual. Tap Refresh in a minute to check for new numbers.", kind: "warn" });
+        return;
+      }
+      try {
+        const fresh = await fetchSnapshot();
+        if (new Date(fresh.lastCheckedAt).getTime() > baseMs) {
+          stopPolling();
+          loadSeq.current++;
+          setSnap(fresh);
+          setSnapshotAt(fresh.lastCheckedAt);
+          setLiveAt(null);
+          setLivePlatforms([]);
+          setLiveFailed(false);
+          setLoading(false);
+          setSyncBusy(false);
+          setSyncMsg({ text: "Full live sync complete!", kind: "ok" });
+        }
+      } catch { /* try again on the next poll */ }
+    }, FULL_SYNC_POLL_MS);
+  }, [stopPolling]);
+
+  const fullSync = useCallback(async () => {
+    if (syncBusy) return;
+    setSyncBusy(true);
+    setSyncMsg(null);
+    let baseline = snapshotAt;
+    try { baseline = (await fetchSnapshot()).lastCheckedAt; } catch { /* use what the page already shows */ }
+    try {
+      const r = await fetch("/api/full-sync", { method: "POST", cache: "no-store" });
+      const j = (await r.json().catch(() => ({}))) as { ok?: boolean; alreadyRunning?: boolean; message?: string; error?: string };
+      if (!r.ok || !j.ok) throw new Error(j.error || "HTTP " + r.status);
+      setSyncMsg({
+        text: j.alreadyRunning && j.message
+          ? j.message
+          : "Full live sync started for Instagram, TikTok, Facebook & Threads — takes about 1–2 minutes. This page will update automatically when it finishes.",
+        kind: "info",
+      });
+      startPolling(baseline);
+    } catch (e) {
+      setSyncBusy(false);
+      setSyncMsg({ text: "Couldn't start the full live sync" + (e instanceof Error && e.message ? " (" + e.message + ")" : "") + ". Try again in a minute.", kind: "warn" });
+    }
+  }, [syncBusy, snapshotAt, startPolling]);
+
   useEffect(() => saveOverrides(overrides), [overrides]);
 
   const apps: EffApp[] = useMemo(() => {
@@ -134,15 +280,31 @@ export default function App() {
           </div>
         </div>
         <div className="head-right">
-          <div className="refreshed">Last checked: {fmtCT(snap?.lastCheckedAt)}{loading && snap ? " · updating…" : ""}</div>
-          <button className="btn primary" onClick={load} disabled={loading}>
-            {loading ? <span className="spinner" aria-hidden="true" /> : <span aria-hidden="true">↻</span>}
-            <span>Refresh</span>
-          </button>
+          <div className="refreshed">
+            Last full sync: {fmtCT(snapshotAt ?? snap?.lastCheckedAt)} · Live check: {liveAt ? fmtCT(liveAt) : liveFailed ? "unavailable" : "…"}
+            {livePlatforms.length > 0 && <span className="live-apps"> ({livePlatforms.map((p) => PLATFORM_NAMES[p] || p).join(", ")})</span>}
+            {loading && snap ? " · updating…" : ""}
+          </div>
+          <div className="head-actions">
+            <button className="btn primary" onClick={load} disabled={loading}>
+              {loading ? <span className="spinner" aria-hidden="true" /> : <span aria-hidden="true">↻</span>}
+              <span>Refresh</span>
+            </button>
+            <button className="btn" onClick={fullSync} disabled={syncBusy} title="Sync Instagram, TikTok, Facebook & Threads (about 1–2 minutes)">
+              {syncBusy ? <span className="spinner dark" aria-hidden="true" /> : <span aria-hidden="true">⟳</span>}
+              <span>{syncBusy ? "Syncing…" : "Full Live Sync"}</span>
+            </button>
+          </div>
         </div>
       </header>
 
       {err && <div className="banner">{err}</div>}
+      {syncMsg && (
+        <div className={"banner sync-banner " + syncMsg.kind} role="status">
+          <span>{syncMsg.text}</span>
+          <button className="icon-btn" onClick={() => setSyncMsg(null)} aria-label="Dismiss">✕</button>
+        </div>
+      )}
 
       {/* ---------- Dashboard ---------- */}
       <section className="dash" aria-label="Dashboard">
@@ -217,7 +379,7 @@ export default function App() {
         {showPlanner && <div className="planner-body"><Planner /></div>}
       </section>
 
-      <footer className="foot">Checked automatically twice a day (10 AM &amp; 10 PM CT). Numbers marked — aren't publicly available for that app. Manual edits are kept until the next automatic check.</footer>
+      <footer className="foot">Checked automatically twice a day (10 AM &amp; 10 PM CT). Refresh also pulls live YouTube, Bluesky, Patreon and Reddit numbers; Full Live Sync updates Instagram, TikTok, Facebook &amp; Threads. Numbers marked — aren't publicly available for that app. Manual edits are kept until the next automatic check.</footer>
 
       {editing && (
         <EditMetrics app={editing} current={overrides[editing.id]} onClose={() => setEditing(null)} onSave={(vals) => {

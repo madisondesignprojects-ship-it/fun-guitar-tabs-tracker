@@ -1,34 +1,42 @@
-// Public, read-only lookups for fun guitar tabs! social accounts. No secrets used.
-const TIMEOUT_MS = 5000;
-const DEFAULT_HANDLE = "funguitartabs";
+// Public, read-only live lookups for fun guitar tabs! social accounts. No secrets used.
+// GET /api/refresh returns fresh public numbers for the platforms reachable from Vercel
+// (YouTube, Bluesky, Patreon, and Reddit when Reddit allows it). Only fields that were
+// genuinely fetched live are returned, so the dashboard never overwrites saved snapshot
+// numbers with 0/null when a platform blocks the server or leaves a field out.
+
+const REQ_TIMEOUT_MS = 4500;
+const BUDGET_MS = 8000; // stay well under the 10s Vercel Hobby function limit
+const HANDLE = "funguitartabs";
+const YT_CHANNEL = "UCM2fH5v7rDUpHLt-FE_I2Eg";
+const BSKY_ACTOR = "funguitartabs.bsky.social";
+const PATREON_CAMPAIGN = "17355956";
 const UA = "FunGuitarTabsTracker/1.0 (read-only public stats; +https://fun-guitar-tabs-tracker.vercel.app)";
-const BROWSER_UA = "Mozilla/5.0 (compatible; FunGuitarTabsTracker/1.0)";
+const BROWSER_UA = "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0 Safari/537.36";
 
-const DEFAULT_ACCOUNTS = [
-  { id: "youtube", platform: "YouTube", handle: DEFAULT_HANDLE, url: "https://www.youtube.com/@funguitartabs", channelId: "UCM2fH5v7rDUpHLt-FE_I2Eg" },
-  { id: "patreon", platform: "Patreon", handle: DEFAULT_HANDLE, url: "https://www.patreon.com/funguitartabs", channelId: "" },
-  { id: "tiktok", platform: "TikTok", handle: "fun.guitar.tabs", url: "https://www.tiktok.com/@fun.guitar.tabs", channelId: "" },
-  { id: "instagram", platform: "Instagram", handle: DEFAULT_HANDLE, url: "https://www.instagram.com/funguitartabs", channelId: "" },
-  { id: "bluesky", platform: "Bluesky", handle: DEFAULT_HANDLE, url: "https://bsky.app/profile/funguitartabs.bsky.social", channelId: "" },
-  { id: "x", platform: "X", handle: DEFAULT_HANDLE, url: "https://x.com/funguitartabs", channelId: "" },
-  { id: "reddit", platform: "Reddit", handle: DEFAULT_HANDLE, url: "https://www.reddit.com/user/funguitartabs", channelId: "" },
-  { id: "threads", platform: "Threads", handle: DEFAULT_HANDLE, url: "https://www.threads.net/@funguitartabs", channelId: "" },
-  { id: "facebook", platform: "Facebook", handle: DEFAULT_HANDLE, url: "https://www.facebook.com/funguitartabs/", channelId: "" },
-];
+const started = () => Date.now();
 
-const cleanHandle = (h) => String(h || DEFAULT_HANDLE).trim().replace(/^@/, "").replace(/[^A-Za-z0-9._-]/g, "") || DEFAULT_HANDLE;
-const keyOf = (a) => String(a.id || a.platform || "").toLowerCase().replace(/[^a-z]/g, "");
-
-async function get(url, headers = {}) {
+async function get(url, headers = {}, deadline = Infinity) {
+  const remaining = deadline - Date.now();
+  if (remaining <= 200) throw Object.assign(new Error("budget"), { name: "AbortError" });
   const ctrl = new AbortController();
-  const t = setTimeout(() => ctrl.abort(), TIMEOUT_MS);
+  const t = setTimeout(() => ctrl.abort(), Math.min(REQ_TIMEOUT_MS, remaining));
   try {
-    const res = await fetch(url, { headers: { "User-Agent": BROWSER_UA, "Accept-Language": "en-US,en;q=0.9", ...headers }, signal: ctrl.signal, redirect: "follow" });
+    const res = await fetch(url, {
+      headers: { "User-Agent": BROWSER_UA, "Accept-Language": "en-US,en;q=0.9", ...headers },
+      signal: ctrl.signal,
+      redirect: "follow",
+    });
     const text = await res.text().catch(() => "");
-    return { status: res.status, ok: res.ok, text, finalUrl: res.url };
+    return { status: res.status, ok: res.ok, text };
   } finally {
     clearTimeout(t);
   }
+}
+
+async function getJson(url, headers, deadline) {
+  const r = await get(url, { Accept: "application/json", ...(headers || {}) }, deadline);
+  if (!r.ok) return { status: r.status, json: null };
+  try { return { status: r.status, json: JSON.parse(r.text) }; } catch { return { status: r.status, json: null }; }
 }
 
 function decodeEntities(s) {
@@ -38,7 +46,7 @@ function decodeEntities(s) {
 }
 
 function parseCount(s) {
-  if (!s) return null;
+  if (s == null) return null;
   const m = String(s).replace(/,/g, "").match(/([\d.]+)\s*([KMB])?/i);
   if (!m) return null;
   let n = parseFloat(m[1]);
@@ -47,157 +55,237 @@ function parseCount(s) {
   return isFinite(n) ? Math.round(n) : null;
 }
 
-async function bluesky(a) {
-  let actor = cleanHandle(a.handle);
-  if (!actor.includes(".")) actor += ".bsky.social";
-  const base = { id: a.id, platform: "Bluesky", autoSupported: true, actor };
-  const r = await get("https://public.api.bsky.app/xrpc/app.bsky.actor.getProfile?actor=" + encodeURIComponent(actor), { Accept: "application/json" });
-  if (r.status === 400 || r.status === 404) return { ...base, exists: false, message: "Profile not found" };
-  if (!r.ok) return { ...base, exists: null, message: "Bluesky check failed (HTTP " + r.status + ")" };
-  let p;
-  try { p = JSON.parse(r.text); } catch { return { ...base, exists: null, message: "Bad Bluesky response" }; }
-  const out = { ...base, exists: true, followers: typeof p.followersCount === "number" ? p.followersCount : null, postsCount: typeof p.postsCount === "number" ? p.postsCount : null, displayName: p.displayName || null, recentPosts: [] };
-  try {
-    const f = await get("https://public.api.bsky.app/xrpc/app.bsky.feed.getAuthorFeed?actor=" + encodeURIComponent(actor) + "&limit=5&filter=posts_no_replies", { Accept: "application/json" });
-    if (f.ok) {
-      const j = JSON.parse(f.text);
-      out.recentPosts = (j.feed || []).slice(0, 5).map((it) => {
-        const post = it.post || {};
-        const rkey = String(post.uri || "").split("/").pop();
-        const text = (post.record && post.record.text) || "";
-        return {
-          platform: "bluesky",
-          title: text.split("\n")[0].slice(0, 120) || "Bluesky post",
-          url: "https://bsky.app/profile/" + actor + "/post/" + rkey,
-          date: (post.record && post.record.createdAt) || post.indexedAt || null,
-          likes: typeof post.likeCount === "number" ? post.likeCount : 0,
-          views: null,
-        };
-      });
-    }
-  } catch { /* feed optional */ }
+const isNum = (v) => typeof v === "number" && isFinite(v);
+const sum = (arr) => arr.reduce((a, b) => a + (b || 0), 0);
+
+// Drop null/undefined fields so callers only see genuinely fetched values.
+function compact(obj) {
+  const out = {};
+  for (const [k, v] of Object.entries(obj)) if (v !== null && v !== undefined) out[k] = v;
   return out;
 }
 
-async function youtubeFeed(channelId) {
-  const f = await get("https://www.youtube.com/feeds/videos.xml?channel_id=" + encodeURIComponent(channelId), { Accept: "application/atom+xml" });
-  if (!f.ok) return [];
-  const entries = f.text.split("<entry>").slice(1, 6);
-  return entries.map((e) => {
-    const vid = (e.match(/<yt:videoId>([^<]+)<\/yt:videoId>/) || [])[1];
-    const title = decodeEntities((e.match(/<title>([\s\S]*?)<\/title>/) || [])[1] || "YouTube video");
-    const published = (e.match(/<published>([^<]+)<\/published>/) || [])[1] || null;
+// ---------------- YouTube ----------------
+function parseRss(xml) {
+  const map = new Map();
+  for (const e of String(xml).split("<entry>").slice(1)) {
+    const id = (e.match(/<yt:videoId>([^<]+)<\/yt:videoId>/) || [])[1];
+    if (!id) continue;
     const views = (e.match(/<media:statistics[^>]*views="(\d+)"/) || [])[1];
     const likes = (e.match(/<media:starRating[^>]*count="(\d+)"/) || [])[1];
-    return { platform: "youtube", title, url: vid ? "https://www.youtube.com/watch?v=" + vid : null, date: published, views: views ? Number(views) : null, likes: likes ? Number(likes) : null };
-  }).filter((v) => v.url);
+    map.set(id, {
+      id,
+      title: decodeEntities((e.match(/<title>([\s\S]*?)<\/title>/) || [])[1] || "YouTube video"),
+      date: ((e.match(/<published>([^<]+)<\/published>/) || [])[1] || "").slice(0, 10) || null,
+      views: views != null ? Number(views) : null,
+      likes: likes != null ? Number(likes) : null,
+    });
+  }
+  return map;
 }
 
-async function youtube(a) {
-  const handle = cleanHandle(a.handle);
-  const base = { id: a.id, platform: "YouTube", autoSupported: true };
-  let channelId = /^UC[\w-]{20,}$/.test(String(a.channelId || "")) ? a.channelId : null;
-  const r = await get("https://www.youtube.com/@" + encodeURIComponent(handle));
-  let exists = null;
-  if (r.status === 404) exists = false;
-  else if (r.ok) {
-    const canon = (r.text.match(/<link rel="canonical" href="([^"]+)"/) || [])[1] || "";
-    exists = /\/channel\/UC|\/@/.test(canon) || /"channelId":"UC/.test(r.text) ? true : null;
-    if (!channelId) {
-      channelId = (r.text.match(/<link rel="canonical" href="https:\/\/www\.youtube\.com\/channel\/(UC[\w-]+)"/) || [])[1]
-        || (r.text.match(/"externalId":"(UC[\w-]+)"/) || [])[1]
-        || (r.text.match(/"channelId":"(UC[\w-]+)"/) || [])[1] || null;
-    }
-  }
-  if (exists === false && !channelId) return { ...base, exists: false, message: "Channel not found" };
-  const subsText = (r.text.match(/"([\d.,]+[KMB]? subscribers?)"/) || [])[1] || null;
-  const out = { ...base, exists: exists === null && channelId ? true : exists, channelId, subscribers: parseCount(subsText), followers: parseCount(subsText), recentPosts: [] };
-  if (channelId) {
-    try {
-      out.recentPosts = await youtubeFeed(channelId);
-      if (out.recentPosts.length && out.exists !== true) out.exists = true;
-    } catch { /* feed optional */ }
-  }
-  if (out.exists === null) out.message = "Couldn't confirm channel (HTTP " + r.status + ")";
+function parseWatch(html, id) {
+  const out = { id };
+  const vc = (html.match(/"videoDetails":\{[\s\S]{0,4000}?"viewCount":"(\d+)"/) || html.match(/"viewCount":"(\d+)"/) || [])[1];
+  if (vc != null) out.views = Number(vc);
+  const lk = (html.match(/"likeCount":"(\d+)"/) || [])[1];
+  if (lk != null) out.likes = Number(lk);
+  const cc = (html.match(/"engagementPanelTitleHeaderRenderer":\{"title":\{"runs":\[\{"text":"Comments"\}\]\},"contextualInfo":\{"runs":\[\{"text":"([\d,.KMB]+)"/) || [])[1];
+  if (cc != null) out.comments = parseCount(cc);
+  else if (/Comments are turned off\.(?!["'])/.test(html) && /"commentsEntryPointHeaderRenderer"|"engagementPanelTitleHeaderRenderer"/.test(html) === false && /commenting is turned off|Comments are turned off for this video/i.test(html)) out.comments = 0;
+  const title = (html.match(/"videoDetails":\{[\s\S]{0,2000}?"title":"((?:[^"\\]|\\.)*)"/) || [])[1];
+  if (title) { try { out.title = JSON.parse('"' + title + '"'); } catch { /* ignore */ } }
+  const pd = (html.match(/"publishDate":"(\d{4}-\d{2}-\d{2})/) || html.match(/"uploadDate":"(\d{4}-\d{2}-\d{2})/) || [])[1];
+  if (pd) out.date = pd;
   return out;
 }
 
-async function reddit(a) {
-  const handle = cleanHandle(a.handle);
-  const base = { id: a.id, platform: "Reddit", autoSupported: true };
-  const r = await get("https://www.reddit.com/user/" + encodeURIComponent(handle) + "/about.json", { "User-Agent": UA, Accept: "application/json" });
-  if (r.status === 404) return { ...base, exists: false, message: "User not found" };
-  if (!r.ok) return { ...base, exists: null, message: "Reddit check unavailable (HTTP " + r.status + ")" };
-  let j;
-  try { j = JSON.parse(r.text); } catch { return { ...base, exists: null, message: "Reddit returned a non-JSON page" }; }
-  const d = j && j.data;
-  if (!d || j.error) return { ...base, exists: false, message: "User not found" };
-  const karma = (typeof d.total_karma === "number" ? d.total_karma : (d.link_karma || 0) + (d.comment_karma || 0));
-  return { ...base, exists: true, karma, followers: null };
-}
+async function youtube(deadline) {
+  const notes = [];
+  const [channel, shorts, videosTab, rss] = await Promise.allSettled([
+    get("https://www.youtube.com/@" + HANDLE, {}, deadline),
+    get("https://www.youtube.com/@" + HANDLE + "/shorts", {}, deadline),
+    get("https://www.youtube.com/@" + HANDLE + "/videos", {}, deadline),
+    get("https://www.youtube.com/feeds/videos.xml?channel_id=" + YT_CHANNEL, { Accept: "application/atom+xml" }, deadline),
+  ]);
+  const val = (p) => (p.status === "fulfilled" && p.value && p.value.ok ? p.value.text : "");
+  const channelHtml = val(channel) || val(shorts);
+  const app = { id: "youtube" };
+  const metrics = {};
 
-async function patreon(a) {
-  const handle = cleanHandle(a.handle);
-  const base = { id: a.id, platform: "Patreon", autoSupported: true };
-  const r = await get("https://www.patreon.com/" + encodeURIComponent(handle));
-  if (r.status === 404) return { ...base, exists: false, message: "Page not found" };
-  if (r.status === 200) {
-    const notFound = /Page not found|couldn.t find that page/i.test(r.text.slice(0, 200000)) && !new RegExp('"vanity"\\s*:\\s*"' + handle + '"', "i").test(r.text);
-    return { ...base, exists: notFound ? false : true, message: notFound ? "Page not found" : "Page reachable" };
+  const subsText = (channelHtml.match(/([\d.,]+[KMB]?)\s+subscribers?/i) || [])[1];
+  if (subsText) app.followers = parseCount(subsText);
+
+  const rssMap = rss.status === "fulfilled" && rss.value.ok ? parseRss(rss.value.text) : new Map();
+  const ids = new Set(rssMap.keys());
+  for (const html of [val(shorts), val(videosTab)]) {
+    for (const m of html.matchAll(/\/shorts\/([\w-]{11})/g)) ids.add(m[1]);
+    for (const m of html.matchAll(/"videoRenderer":\{"videoId":"([\w-]{11})"/g)) ids.add(m[1]);
   }
-  return { ...base, exists: null, message: "Patreon check unavailable (HTTP " + r.status + ")" };
+  const idList = [...ids];
+  if (idList.length) app.posts = idList.length;
+
+  // Per-video pages give exact views, likes and comment counts.
+  const pages = await Promise.allSettled(idList.map(async (id) => {
+    const r = await get("https://www.youtube.com/watch?v=" + id + "&hl=en", {}, deadline);
+    if (!r.ok) throw new Error("HTTP " + r.status);
+    return parseWatch(r.text, id);
+  }));
+  const pageMap = new Map();
+  pages.forEach((p) => { if (p.status === "fulfilled") pageMap.set(p.value.id, p.value); });
+
+  const posts = idList.map((id) => {
+    const r = rssMap.get(id) || {};
+    const w = pageMap.get(id) || {};
+    return compact({
+      id,
+      title: r.title || w.title || "YouTube video",
+      url: "https://www.youtube.com/watch?v=" + id,
+      date: r.date || w.date || null,
+      views: isNum(w.views) ? w.views : r.views,
+      likes: isNum(w.likes) ? w.likes : r.likes,
+      comments: isNum(w.comments) ? w.comments : null,
+    });
+  });
+
+  if (posts.length) {
+    const allHave = (k) => posts.every((p) => isNum(p[k]));
+    if (allHave("views")) metrics.views = sum(posts.map((p) => p.views));
+    if (allHave("likes")) metrics.likes = sum(posts.map((p) => p.likes));
+    if (allHave("comments")) metrics.comments = sum(posts.map((p) => p.comments));
+    posts.sort((a, b) => String(b.date || "").localeCompare(String(a.date || "")));
+    app.recentPosts = posts;
+    if (pageMap.size < idList.length) notes.push((idList.length - pageMap.size) + " video page(s) not read");
+  } else {
+    notes.push("No video list returned");
+  }
+  if (Object.keys(metrics).length) app.metrics = metrics;
+  const live = app.followers != null || app.posts != null || Object.keys(metrics).length > 0;
+  return { app: live ? app : null, note: notes.join("; ") || null };
 }
 
-function manual(a) {
-  return { id: a.id, platform: a.platform || a.id, autoSupported: false, status: "manual", message: "Manual update" };
-}
-
-async function check(a) {
-  const k = keyOf(a);
+// ---------------- Bluesky ----------------
+async function bluesky(deadline) {
+  const p = await getJson("https://public.api.bsky.app/xrpc/app.bsky.actor.getProfile?actor=" + BSKY_ACTOR, {}, deadline);
+  if (!p.json) return { app: null, note: "Bluesky unavailable (HTTP " + p.status + ")" };
+  const app = { id: "bluesky" };
+  if (isNum(p.json.followersCount)) app.followers = p.json.followersCount;
+  if (isNum(p.json.postsCount)) app.posts = p.json.postsCount;
   try {
-    if (k === "bluesky") return await bluesky(a);
-    if (k === "youtube") return await youtube(a);
-    if (k === "reddit") return await reddit(a);
-    if (k === "patreon") return await patreon(a);
-    return manual(a);
-  } catch (e) {
-    const timedOut = e && e.name === "AbortError";
-    return { id: a.id, platform: a.platform || a.id, autoSupported: true, exists: null, message: timedOut ? "Timed out" : "Check failed" };
-  }
+    const f = await getJson("https://public.api.bsky.app/xrpc/app.bsky.feed.getAuthorFeed?actor=" + BSKY_ACTOR + "&limit=50&filter=posts_no_replies", {}, deadline);
+    if (f.json && Array.isArray(f.json.feed)) {
+      const posts = f.json.feed.map((x) => x.post).filter((x) => x && x.author && x.author.handle === BSKY_ACTOR);
+      const metrics = {
+        likes: sum(posts.map((x) => x.likeCount)),
+        comments: sum(posts.map((x) => x.replyCount)),
+        shares: sum(posts.map((x) => (x.repostCount || 0) + (x.quoteCount || 0))),
+      };
+      if (app.posts === 0) { metrics.likes = 0; metrics.comments = 0; metrics.shares = 0; }
+      app.metrics = metrics;
+      app.recentPosts = posts.slice(0, 10).map((x) => ({
+        id: x.uri,
+        title: ((x.record && x.record.text) || "").split("\n")[0].slice(0, 120) || "Bluesky post",
+        url: "https://bsky.app/profile/" + BSKY_ACTOR + "/post/" + String(x.uri).split("/").pop(),
+        date: (x.record && x.record.createdAt) || null,
+        likes: x.likeCount ?? 0,
+        comments: x.replyCount ?? 0,
+        shares: (x.repostCount || 0) + (x.quoteCount || 0),
+      }));
+    }
+  } catch { /* feed optional */ }
+  const live = app.followers != null || app.posts != null;
+  return { app: live ? app : null, note: null };
 }
 
-async function readBody(req) {
-  if (req.body && typeof req.body === "object") return req.body;
-  if (typeof req.body === "string") { try { return JSON.parse(req.body); } catch { return {}; } }
-  const chunks = [];
-  for await (const c of req) chunks.push(c);
-  const s = Buffer.concat(chunks).toString("utf8");
-  try { return s ? JSON.parse(s) : {}; } catch { return {}; }
+// ---------------- Reddit ----------------
+async function reddit(deadline) {
+  const headers = { "User-Agent": UA };
+  const r = await getJson("https://www.reddit.com/user/" + HANDLE + "/about.json", headers, deadline);
+  if (!r.json || !r.json.data) return { app: null, note: "Reddit unavailable (HTTP " + r.status + ")" };
+  const d = r.json.data;
+  const app = { id: "reddit" };
+  const karma = isNum(d.total_karma) ? d.total_karma : (isNum(d.link_karma) || isNum(d.comment_karma) ? (d.link_karma || 0) + (d.comment_karma || 0) : null);
+  if (karma != null) app.karma = karma;
+  try {
+    const s = await getJson("https://www.reddit.com/user/" + HANDLE + "/submitted.json?limit=100", headers, deadline);
+    const children = s.json && s.json.data && Array.isArray(s.json.data.children) ? s.json.data.children : null;
+    if (children) {
+      const posts = children.map((c) => c.data).filter(Boolean);
+      app.posts = posts.length;
+      app.metrics = { likes: sum(posts.map((x) => x.score)), comments: sum(posts.map((x) => x.num_comments)) };
+      app.recentPosts = posts.slice(0, 10).map((x) => compact({
+        id: x.id, title: x.title, url: "https://www.reddit.com" + x.permalink,
+        date: x.created_utc ? new Date(x.created_utc * 1000).toISOString().slice(0, 10) : null,
+        likes: x.score, comments: x.num_comments,
+      }));
+    }
+  } catch { /* posts optional */ }
+  const live = app.karma != null || app.posts != null;
+  return { app: live ? app : null, note: null };
 }
+
+// ---------------- Patreon ----------------
+async function patreon(deadline) {
+  const app = { id: "patreon" };
+  const [c, p] = await Promise.allSettled([
+    getJson("https://www.patreon.com/api/campaigns/" + PATREON_CAMPAIGN + "?fields%5Bcampaign%5D=patron_count,paid_member_count", {}, deadline),
+    getJson("https://www.patreon.com/api/posts?filter%5Bcampaign_id%5D=" + PATREON_CAMPAIGN + "&fields%5Bpost%5D=title,like_count,comment_count,published_at,url&page%5Bcount%5D=50&sort=-published_at", {}, deadline),
+  ]);
+  if (c.status === "fulfilled" && c.value.json && c.value.json.data) {
+    const at = c.value.json.data.attributes || {};
+    if (isNum(at.patron_count)) app.followers = at.patron_count;
+    if (isNum(at.paid_member_count)) app.paidMembers = at.paid_member_count;
+  }
+  if (p.status === "fulfilled" && p.value.json && Array.isArray(p.value.json.data)) {
+    const posts = p.value.json.data;
+    const more = p.value.json.meta && p.value.json.meta.pagination && p.value.json.meta.pagination.cursors && p.value.json.meta.pagination.cursors.next;
+    if (!more) app.posts = posts.length;
+    const metrics = {};
+    if (!more && posts.every((x) => x.attributes && isNum(x.attributes.like_count))) metrics.likes = sum(posts.map((x) => x.attributes.like_count));
+    if (!more && posts.every((x) => x.attributes && isNum(x.attributes.comment_count))) metrics.comments = sum(posts.map((x) => x.attributes.comment_count));
+    if (Object.keys(metrics).length) app.metrics = metrics;
+    app.recentPosts = posts.map((x) => compact({
+      id: x.id, title: x.attributes && x.attributes.title, url: x.attributes && x.attributes.url,
+      date: x.attributes && x.attributes.published_at,
+      likes: x.attributes && x.attributes.like_count, comments: x.attributes && x.attributes.comment_count,
+    }));
+  }
+  const live = app.followers != null || app.posts != null || !!app.metrics;
+  return { app: live ? app : null, note: live ? null : "Patreon unavailable" };
+}
+
+const CHECKS = { youtube, bluesky, reddit, patreon };
 
 export default async function handler(req, res) {
   res.setHeader("Content-Type", "application/json; charset=utf-8");
-  res.setHeader("Cache-Control", "no-store");
-  try {
-    let accounts = DEFAULT_ACCOUNTS;
-    if (req.method === "POST") {
-      const body = await readBody(req);
-      if (body && Array.isArray(body.accounts) && body.accounts.length) {
-        accounts = body.accounts.filter((a) => a && typeof a === "object").slice(0, 12).map((a, i) => ({
-          id: String(a.id || a.platform || "acct" + i).toLowerCase(),
-          platform: String(a.platform || a.id || ""),
-          handle: cleanHandle(a.handle),
-          url: typeof a.url === "string" ? a.url : "",
-          channelId: typeof a.channelId === "string" ? a.channelId : "",
-        }));
-      }
+  res.setHeader("Cache-Control", "no-store, max-age=0");
+  const t0 = started();
+  const deadline = t0 + BUDGET_MS;
+  const ids = Object.keys(CHECKS);
+  const settled = await Promise.allSettled(ids.map((id) => CHECKS[id](deadline)));
+  const apps = [];
+  const livePlatforms = [];
+  const skipped = {};
+  settled.forEach((s, i) => {
+    const id = ids[i];
+    if (s.status === "fulfilled" && s.value && s.value.app) {
+      const checkedAt = new Date().toISOString();
+      apps.push({ ...s.value.app, checkedAt });
+      livePlatforms.push(id);
+      if (s.value.note) skipped[id] = s.value.note;
+    } else {
+      skipped[id] = s.status === "fulfilled" ? (s.value && s.value.note) || "unavailable" : (s.reason && s.reason.name === "AbortError" ? "timed out" : "check failed");
     }
-    const results = await Promise.all(accounts.map(check));
-    const recentPosts = results.flatMap((r) => (Array.isArray(r.recentPosts) ? r.recentPosts : []));
-    res.statusCode = 200;
-    res.end(JSON.stringify({ ok: true, fetchedAt: new Date().toISOString(), results, recentPosts }));
-  } catch (e) {
-    res.statusCode = 200;
-    res.end(JSON.stringify({ ok: true, fetchedAt: new Date().toISOString(), results: [], recentPosts: [], error: "refresh failed" }));
-  }
+  });
+  res.statusCode = 200;
+  res.end(JSON.stringify({
+    ok: true,
+    fetchedAt: new Date().toISOString(),
+    elapsedMs: Date.now() - t0,
+    livePlatforms,
+    apps,
+    skipped,
+    // Platforms that need the signed-in browser check; use Full Live Sync for these.
+    browserOnlyPlatforms: ["instagram", "tiktok", "facebook", "threads"],
+  }));
 }
