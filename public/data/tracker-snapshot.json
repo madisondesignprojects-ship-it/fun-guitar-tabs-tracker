@@ -1,14 +1,14 @@
 {
   "version": 2,
-  "lastCheckedAt": "2027-01-01T00:54:13.130Z",
+  "lastCheckedAt": "2027-01-01T04:16:59.847Z",
   "liveCount": 8,
   "totals": {
-    "views": 194134,
-    "likes": 10876,
-    "comments": 72,
-    "shares": 2306,
-    "saves": 7935,
-    "followers": 205
+    "views": 195097,
+    "likes": 10916,
+    "comments": 73,
+    "shares": 2316,
+    "saves": 7952,
+    "followers": 206
   },
   "apps": [
     {
@@ -18,11 +18,11 @@
       "url": "https://www.youtube.com/@funguitartabs",
       "status": "live",
       "followers": 9,
-      "posts": 12,
+      "posts": 13,
       "metrics": {
-        "views": 14873,
-        "likes": 167,
-        "comments": 16,
+        "views": 15294,
+        "likes": 175,
+        "comments": 17,
         "shares": null,
         "saves": null
       },
@@ -44,12 +44,12 @@
           "url": "https://www.youtube.com/watch?v=8kTw5ReQgi4"
         },
         {
-          "author": "@Yolinnazario",
-          "text": "Hi 👋",
+          "author": "@funguitartabs",
+          "text": "Printable 1-page PDF tab for the Space Song slide riff (Beach House) is on Patreon: https://www.patreon.com/c/funguitartabs — members get printable PDF tabs, ad-free 3D practice videos, and song requests starting at $5/mo, and every member supports our dream of teaching guitar. What Beach House song should we tab next?",
           "likes": 0,
-          "date": "2026-12-31T04:00:00.000Z",
-          "postTitle": "Entombed - Deftones Intro Tap | 3D Guitar Tab (Tapping) #shorts",
-          "url": "https://www.youtube.com/watch?v=1bt6lfTOQ3Q"
+          "date": "2026-12-31T21:00:00.000Z",
+          "postTitle": "Space Song - Beach House Slide Riff | 3D Guitar Tab (Easy Slide) #shorts",
+          "url": "https://www.youtube.com/watch?v=EpP47kx0ZO8"
         },
         {
           "author": "@funguitartabs",
@@ -61,14 +61,23 @@
         },
         {
           "author": "@Yolinnazario",
-          "text": "Hi",
+          "text": "Hi 👋",
           "likes": 0,
-          "date": "2026-12-31T04:00:00.000Z",
-          "postTitle": "Riptide - Vance Joy Intro | 3D Guitar Tab (Capo 1) #shorts",
-          "url": "https://www.youtube.com/watch?v=RBb5GBxVFHY"
+          "date": "2026-12-31T00:00:00.000Z",
+          "postTitle": "Entombed - Deftones Intro Tap | 3D Guitar Tab (Tapping) #shorts",
+          "url": "https://www.youtube.com/watch?v=1bt6lfTOQ3Q"
         }
       ],
       "recentPosts": [
+        {
+          "id": "EpP47kx0ZO8",
+          "title": "Space Song - Beach House Slide Riff | 3D Guitar Tab (Easy Slide) #shorts",
+          "url": "https://www.youtube.com/watch?v=EpP47kx0ZO8",
+          "date": "2026-12-31",
+          "views": 405,
+          "likes": 8,
+          "comments": 1
+        },
         {
           "id": "1bt6lfTOQ3Q",
           "title": "Entombed - Deftones Intro Tap | 3D Guitar Tab (Tapping) #shorts",
@@ -101,7 +110,7 @@
           "title": "Wish You Were Here - Pink Floyd Intro Solo | 3D Guitar Tab (Standard Tuning) #shorts",
           "url": "https://www.youtube.com/watch?v=C-_hz-nWI4s",
           "date": "2026-12-28",
-          "views": 1346,
+          "views": 1347,
           "likes": 11,
           "comments": 1
         },
@@ -110,7 +119,7 @@
           "title": "Sweden - C418 (Minecraft) Easy 3D Guitar Tab #shorts",
           "url": "https://www.youtube.com/watch?v=145WeLsY4e0",
           "date": "2026-12-27",
-          "views": 1120,
+          "views": 1130,
           "likes": 11,
           "comments": 1
         },
@@ -119,7 +128,7 @@
           "title": "So Far So Fake - Pierce the Veil Easy 3D Guitar Tab (Drop D) #shorts",
           "url": "https://www.youtube.com/watch?v=fSZgHqAiBLw",
           "date": "2026-12-27",
-          "views": 1143,
+          "views": 1148,
           "likes": 5,
           "comments": 1
         },
@@ -181,7 +190,7 @@
       "autoTracked": true,
       "needsBrowserCheck": false,
       "trackingNote": "Auto-synced from the public YouTube channel (video list, views, likes, comments). Shares and saves aren't public on YouTube.",
-      "checkedAt": "2027-01-01T00:43:59.392Z",
+      "checkedAt": "2027-01-01T04:08:31.736Z",
       "channelId": "UCM2fH5v7rDUpHLt-FE_I2Eg"
     },
     {
@@ -341,7 +350,7 @@
       "autoTracked": true,
       "needsBrowserCheck": false,
       "trackingNote": "Auto-synced from Patreon's public page data (members, posts, likes, comments). Views, shares and saves aren't public.",
-      "checkedAt": "2027-01-01T00:43:59.459Z",
+      "checkedAt": "2027-01-01T04:08:31.818Z",
       "paidMembers": 0
     },
     {
@@ -353,11 +362,11 @@
       "followers": 8,
       "posts": 11,
       "metrics": {
-        "views": 4350,
-        "likes": 221,
+        "views": 4371,
+        "likes": 223,
         "comments": 1,
         "shares": 8,
-        "saves": 105
+        "saves": 106
       },
       "topComments": [
         {
@@ -375,7 +384,7 @@
           "title": "Entombed — Deftones",
           "url": "https://www.tiktok.com/@fun.guitar.tabs/video/7725574547360992526",
           "date": "2026-12-31",
-          "views": 255,
+          "views": 258,
           "likes": 18,
           "comments": 0,
           "shares": 0,
@@ -408,19 +417,19 @@
           "title": "Sweden - C418 (Minecraft)",
           "url": "https://www.tiktok.com/@fun.guitar.tabs/video/7724063180514692365",
           "date": "2026-12-27",
-          "views": 379,
-          "likes": 24,
+          "views": 380,
+          "likes": 25,
           "comments": 1,
           "shares": 1,
-          "saves": 15
+          "saves": 16
         },
         {
           "id": "7723937478725389581",
           "title": "So Far So Fake - Pierce the Veil",
           "url": "https://www.tiktok.com/@fun.guitar.tabs/video/7723937478725389581",
           "date": "2026-12-27",
-          "views": 1440,
-          "likes": 115,
+          "views": 1457,
+          "likes": 116,
           "comments": 0,
           "shares": 7,
           "saves": 69
@@ -495,8 +504,8 @@
       "autoTracked": false,
       "needsBrowserCheck": false,
       "trackingNote": "Synced from signed-in TikTok Studio (11 videos listed; Studio's Posts tab said 12, but only these 11 videos were listed, and Drafts was 0). The previously listed Dec 30 Entombed video is no longer in the list and has been replaced by a new Dec 31 Entombed video. Totals are the sum of listed per-video metrics. Followers 8.",
-      "checkedAt": "2027-01-01T00:54:13.130Z",
-      "browserCheckedAt": "2027-01-01T00:54:13.130Z"
+      "checkedAt": "2027-01-01T04:08:31.819Z",
+      "browserCheckedAt": "2027-01-01T04:16:59.847Z"
     },
     {
       "id": "instagram",
@@ -504,20 +513,20 @@
       "handle": "@funguitartabs",
       "url": "https://www.instagram.com/funguitartabs/",
       "status": "live",
-      "followers": 184,
+      "followers": 185,
       "posts": 14,
       "metrics": {
-        "views": 171594,
-        "likes": 10463,
+        "views": 172095,
+        "likes": 10492,
         "comments": 40,
-        "shares": 2298,
-        "saves": 7826
+        "shares": 2308,
+        "saves": 7842
       },
       "topComments": [
         {
           "author": "@guitar_addicted94",
           "text": "Hypergamy",
-          "likes": 279,
+          "likes": 281,
           "date": null,
           "postTitle": "YKWIM? (Yot Club)",
           "url": "https://www.instagram.com/funguitartabs/reel/DhOKqQhTGFJ/"
@@ -533,7 +542,7 @@
         {
           "author": "@funguitartabs",
           "text": "Printable PDF guitar tab + full versions & song requests are up on Patreon (link in bio) 🎸🔥",
-          "likes": 10,
+          "likes": 11,
           "date": null,
           "postTitle": "YKWIM? (Yot Club)",
           "url": "https://www.instagram.com/funguitartabs/reel/DhOKqQhTGFJ/"
@@ -560,17 +569,17 @@
           "id": "DhoJQX3zxMO",
           "title": "Space Song — Beach House",
           "url": "https://www.instagram.com/p/DhoJQX3zxMO/",
-          "views": 1106,
-          "likes": 23,
+          "views": 1204,
+          "likes": 27,
           "comments": 1,
-          "shares": 8,
-          "saves": 19
+          "shares": 10,
+          "saves": 21
         },
         {
           "id": "DhlNzVszdWx",
           "title": "Entombed — Deftones",
           "url": "https://www.instagram.com/funguitartabs/reel/DhlNzVszdWx/",
-          "views": 1313,
+          "views": 1314,
           "likes": 59,
           "comments": 1,
           "shares": 2,
@@ -600,7 +609,7 @@
           "id": "DheSGJtzQyD",
           "title": "Wish You Were Here — Pink Floyd",
           "url": "https://www.instagram.com/funguitartabs/reel/DheSGJtzQyD/",
-          "views": 1430,
+          "views": 1433,
           "likes": 40,
           "comments": 5,
           "shares": 1,
@@ -620,7 +629,7 @@
           "id": "DhcItsTTHJ9",
           "title": "So Far So Fake — Pierce the Veil",
           "url": "https://www.instagram.com/funguitartabs/reel/DhcItsTTHJ9/",
-          "views": 1414,
+          "views": 1417,
           "likes": 21,
           "comments": 1,
           "shares": 1,
@@ -630,7 +639,7 @@
           "id": "DhYwqwpza6w",
           "title": "Merry Christmas! Mystery Song #1: Carol of the Bells (Rock Guitar)",
           "url": "https://www.instagram.com/funguitartabs/reel/DhYwqwpza6w/",
-          "views": 2003,
+          "views": 2004,
           "likes": 76,
           "comments": 1,
           "shares": 11,
@@ -650,7 +659,7 @@
           "id": "DhUTJECTeSy",
           "title": "2 mystery Christmas songs are dropping on Christmas Day…",
           "url": "https://www.instagram.com/funguitartabs/p/DhUTJECTeSy/",
-          "views": 28,
+          "views": 29,
           "likes": 1,
           "comments": 0,
           "shares": 0,
@@ -670,7 +679,7 @@
           "id": "DhTtjT1T34G",
           "title": "Do I Wanna Know? – Arctic Monkeys",
           "url": "https://www.instagram.com/funguitartabs/reel/DhTtjT1T34G/",
-          "views": 7630,
+          "views": 7634,
           "likes": 580,
           "comments": 4,
           "shares": 68,
@@ -690,18 +699,18 @@
           "id": "DhOKqQhTGFJ",
           "title": "YKWIM? (Yot Club)",
           "url": "https://www.instagram.com/funguitartabs/reel/DhOKqQhTGFJ/",
-          "views": 146293,
-          "likes": 9393,
+          "views": 146683,
+          "likes": 9418,
           "comments": 21,
-          "shares": 2174,
-          "saves": 7226
+          "shares": 2182,
+          "saves": 7240
         }
       ],
-      "autoTracked": false,
+      "autoTracked": true,
       "needsBrowserCheck": false,
-      "trackingNote": "Synced from signed-in Instagram Insights (14 posts; Space Song — Beach House: 1,106 views; Entombed — Deftones: 1,313 views; Riptide — Vance Joy: 1,197 views; Sunflower — Rex Orange County: 1,225 views; Wish You Were Here — Pink Floyd: 1,430 views; Sweden — C418 (Minecraft): 1,226 views; So Far So Fake — Pierce the Veil: 1,414 views; Merry Christmas! Mystery Song #1: Carol of the Bells (Rock Guitar): 2,003 views; Merry Christmas! Mystery Song #2: Last Christmas by Wham!: 1,598 views; 2 mystery Christmas songs are dropping on Christmas Day…: 28 views; Jingle Bell Rock – Bobby Helms: 3,399 views; Do I Wanna Know? – Arctic Monkeys: 7,630 views; Freakin Out (Dexter and the Moonrocks): 1,732 views; YKWIM? (Yot Club): 146,293 views). Totals are the sum of per-post Insights. Followers 184.",
-      "checkedAt": "2027-01-01T00:54:13.130Z",
-      "browserCheckedAt": "2027-01-01T00:54:13.130Z"
+      "trackingNote": "Synced from signed-in Instagram Insights (14 posts; Space Song — Beach House: 1,204 views; Entombed — Deftones: 1,314 views; Riptide — Vance Joy: 1,197 views; Sunflower — Rex Orange County: 1,225 views; Wish You Were Here — Pink Floyd: 1,433 views; Sweden — C418 (Minecraft): 1,226 views; So Far So Fake — Pierce the Veil: 1,417 views; Merry Christmas! Mystery Song #1: Carol of the Bells (Rock Guitar): 2,004 views; Merry Christmas! Mystery Song #2: Last Christmas by Wham!: 1,598 views; 2 mystery Christmas songs are dropping on Christmas Day…: 29 views; Jingle Bell Rock – Bobby Helms: 3,399 views; Do I Wanna Know? – Arctic Monkeys: 7,634 views; Freakin Out (Dexter and the Moonrocks): 1,732 views; YKWIM? (Yot Club): 146,683 views). Totals are the sum of per-post Insights. Followers 185.",
+      "checkedAt": "2027-01-01T04:08:31.821Z",
+      "browserCheckedAt": "2027-01-01T04:16:59.847Z"
     },
     {
       "id": "bluesky",
@@ -723,7 +732,7 @@
       "autoTracked": true,
       "needsBrowserCheck": false,
       "trackingNote": "Auto-synced from the public Bluesky API. Bluesky doesn't show views or saves publicly.",
-      "checkedAt": "2027-01-01T00:43:59.463Z"
+      "checkedAt": "2027-01-01T04:08:31.823Z"
     },
     {
       "id": "x",
@@ -745,7 +754,7 @@
       "autoTracked": false,
       "needsBrowserCheck": false,
       "trackingNote": "X reports no account with this handle.",
-      "checkedAt": "2027-01-01T00:44:24.705Z"
+      "checkedAt": "2027-01-01T04:08:30.219Z"
     },
     {
       "id": "reddit",
@@ -756,7 +765,7 @@
       "followers": 0,
       "posts": 14,
       "metrics": {
-        "views": 303,
+        "views": 315,
         "likes": 14,
         "comments": 12,
         "shares": 0,
@@ -808,35 +817,35 @@
         {
           "title": "Space Song",
           "url": "https://www.reddit.com/user/funguitartabs/comments/1yye4h1/3d_guitar_tab_space_song_beach_house_slide_riff/",
-          "views": 2,
+          "views": 4,
           "likes": 1,
           "comments": 1
         },
         {
           "title": "Entombed",
           "url": "https://www.reddit.com/user/funguitartabs/comments/1yxgj06/3d_guitar_tab_entombed_deftones_intro_tap/",
-          "views": 12,
+          "views": 15,
           "likes": 1,
           "comments": 1
         },
         {
           "title": "Riptide",
           "url": "https://www.reddit.com/user/funguitartabs/comments/1ywxsze/3d_guitar_tab_riptide_vance_joy_intro_capo_1_96/",
-          "views": 13,
+          "views": 14,
           "likes": 1,
           "comments": 1
         },
         {
           "title": "Sunflower",
           "url": "https://www.reddit.com/comments/1yvslnd",
-          "views": 23,
+          "views": 24,
           "likes": 1,
           "comments": 1
         },
         {
           "title": "Wish You Were Here",
           "url": "https://www.reddit.com/r/u_funguitartabs/comments/1yv8ii5/3d_guitar_tab_wish_you_were_here_pink_floyd_intro/",
-          "views": 18,
+          "views": 19,
           "likes": 1,
           "comments": 1
         },
@@ -850,14 +859,14 @@
         {
           "title": "So Far So Fake",
           "url": "https://www.reddit.com/r/u_funguitartabs/comments/1yukdjz/3d_guitar_tab_so_far_so_fake_pierce_the_veil_drop/",
-          "views": 22,
+          "views": 23,
           "likes": 1,
           "comments": 1
         },
         {
           "title": "Carol of the Bells",
           "url": "https://www.reddit.com/user/funguitartabs/comments/1ytkmqj/merry_christmas_3d_guitar_tab_carol_of_the_bells/",
-          "views": 29,
+          "views": 30,
           "likes": 1,
           "comments": 1
         },
@@ -892,14 +901,14 @@
         {
           "title": "Freakin Out",
           "url": "https://www.reddit.com/user/funguitartabs/comments/1yrfmjf/freakin_out_by_dexter_and_the_moonrocks_first_8/",
-          "views": 38,
+          "views": 39,
           "likes": 1,
           "comments": 0
         },
         {
           "title": "YKWIM?",
           "url": "https://www.reddit.com/user/funguitartabs/comments/1yqes1y/ykwim_by_yot_club_the_main_riff_and_bass_walk_3d/",
-          "views": 40,
+          "views": 41,
           "likes": 1,
           "comments": 0
         }
@@ -907,8 +916,8 @@
       "autoTracked": false,
       "needsBrowserCheck": false,
       "trackingNote": "Synced from signed-in Reddit profile posts (14 profile posts; views are those shown on the profile list, which can differ slightly from Post Insights). Shares and saves weren't displayed; previously recorded shares are retained. All 12 comments seen are the account's own replies, each with 1 point.",
-      "checkedAt": "2027-01-01T00:54:13.130Z",
-      "browserCheckedAt": "2027-01-01T00:54:13.130Z"
+      "checkedAt": "2027-01-01T04:08:31.824Z",
+      "browserCheckedAt": "2027-01-01T04:16:59.847Z"
     },
     {
       "id": "threads",
@@ -1068,8 +1077,8 @@
       "autoTracked": true,
       "needsBrowserCheck": false,
       "trackingNote": "Synced from signed-in Threads Insights and post pages (15 original posts, excluding replies to other users). \"Show me your new guitars!\" is at 48 views and 3 likes. Freakin Out has 2 likes and 1 reply. Space Song has 1 reply, the account's own hashtag continuation. Views are the sum of per-post views. Likes and replies with no displayed count were treated as no visible activity, consistent with previous checks. No reposts or shares were displayed. Threads does not expose saves; the previously recorded saves value is retained.",
-      "checkedAt": "2027-01-01T00:54:13.130Z",
-      "browserCheckedAt": "2027-01-01T00:54:13.130Z"
+      "checkedAt": "2027-01-01T04:08:31.825Z",
+      "browserCheckedAt": "2027-01-01T04:16:59.847Z"
     },
     {
       "id": "facebook",
@@ -1080,8 +1089,8 @@
       "followers": 3,
       "posts": 14,
       "metrics": {
-        "views": 2927,
-        "likes": 4,
+        "views": 2935,
+        "likes": 5,
         "comments": 1,
         "shares": 0,
         "saves": 4
@@ -1101,8 +1110,8 @@
           "id": "1813148659794743",
           "title": "Space Song — Beach House Reel",
           "url": "https://www.facebook.com/reel/1813148659794743",
-          "date": null,
-          "views": 57,
+          "date": "2026-12-31",
+          "views": 63,
           "likes": null,
           "comments": null,
           "shares": null,
@@ -1124,7 +1133,7 @@
           "title": "Riptide — Vance Joy Reel",
           "url": "https://www.facebook.com/reel/1384526723711114/",
           "date": "2026-12-29",
-          "views": 202,
+          "views": 203,
           "likes": 0,
           "comments": 0,
           "shares": 0,
@@ -1201,8 +1210,8 @@
           "title": "Mystery Song #1: Carol of the Bells Reel",
           "url": "https://www.facebook.com/reel/2091451551398430",
           "date": "2026-12-25",
-          "views": 323,
-          "likes": 3,
+          "views": 324,
+          "likes": 4,
           "comments": 0,
           "shares": 0,
           "saves": 3
@@ -1254,7 +1263,7 @@
       "autoTracked": false,
       "needsBrowserCheck": true,
       "trackingNote": "Partially updated from public Facebook pages because Meta Business Suite and Facebook were not signed in. Public view counts updated for 10 reels, including the new Space Song reel. The new reel's likes, comments, shares and saves are unknown and not included in those totals. Other metrics retain values from the last signed-in Meta Business Suite check on Dec 31, 2026 at 10:23 AM CT. Profile and cover photo updates are not counted.",
-      "checkedAt": "2027-01-01T00:43:59.467Z",
+      "checkedAt": "2027-01-01T04:08:31.827Z",
       "browserCheckedAt": "2026-12-31T16:23:11.148Z"
     }
   ]
